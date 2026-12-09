@@ -1,0 +1,9 @@
+package: @deepseek-ai/dsh
+version: 0.2.2-rc.5
+node: v24.12.0
+home: .
+profile: headless
+bundles: @deepseek-ai/dsh-base, @deepseek-ai/dsh-headless
+pluginTree: baseline-headless.yml
+
+DSH_HOME is this directory. Launch with npm run dsh so the user-level ~/.dsh directory is left alone. baseline-headless.yml is the output of dsh --profile headless --dump-config for this pinned build, with the !!js tags removed so a standard YAML parser accepts the expressions.

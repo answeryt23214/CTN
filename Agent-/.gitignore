@@ -1,0 +1,8 @@
+.env
+node_modules/
+__pycache__/
+*.pyc
+*.log
+CTN/store/
+CTN/log/*.jsonl
+Lab/dsh/deepsearch-work/

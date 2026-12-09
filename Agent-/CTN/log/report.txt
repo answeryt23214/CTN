@@ -1,0 +1,35 @@
+第 1 题 Politics & Government
+acceptor f2a35d9dc71ee04353d55357819005a1370f08ae
+proposer 79232a558c571cb61551b39a4ace33d36fba9ea2
+
+改变
+  系统提示词    增加 134 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 22 条   删除 0 条   正文不同 0 条
+  新增          pwsh-20 web_fetch-10 web_fetch-11 web_fetch-12 web_fetch-13 web_fetch-14 web_fetch-15 web_fetch-16 web_fetch-17 web_fetch-18 web_fetch-21 web_fetch-3 web_fetch-4 web_fetch-5 web_fetch-6 web_fetch-7 web_fetch-8 web_fetch-9 web_search-1 web_search-19 web_search-2 web_search-22
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 37905 毫秒    提交者 16441 毫秒
+
+归一化
+  system_prompt_added 1
+  system_prompt_deleted 0
+  context_added 1
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.433742250362749
+

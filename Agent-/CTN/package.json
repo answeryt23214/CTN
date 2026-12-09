@@ -1,0 +1,29 @@
+{
+  "name": "ctn",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./index.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "ctn": "tsx ctn.ts",
+    "init": "tsx ctn.ts init",
+    "write": "tsx ctn.ts prepare",
+    "save": "tsx ctn.ts accept",
+    "judge": "tsx ctn.ts judge",
+    "look": "tsx ctn.ts look",
+    "compare": "tsx ctn.ts compare",
+    "values": "tsx ctn.ts values",
+    "normalize": "tsx ctn.ts normalize"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0",
+    "openai": "^7.71.0"
+  }
+}

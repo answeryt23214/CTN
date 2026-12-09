@@ -1,0 +1,11 @@
+{
+  "name": "lab-pi",
+  "private": true,
+  "description": "Pinned Pi coding agent. Config and sessions stay in ./home.",
+  "scripts": {
+    "pi": "node ./run.mjs"
+  },
+  "dependencies": {
+    "@earendil-works/pi-coding-agent": "1.8.0"
+  }
+}

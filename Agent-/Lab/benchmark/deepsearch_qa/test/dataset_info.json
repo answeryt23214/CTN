@@ -1,0 +1,50 @@
+{
+  "builder_name": "csv",
+  "citation": "",
+  "config_name": "deepsearchqa",
+  "dataset_name": "deepsearchqa",
+  "dataset_size": 361949,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/google/deepsearchqa@b2623f8653065c2672de6d941fc5434cd652376c/DSQA-full.csv": {
+      "num_bytes": 355106,
+      "checksum": null
+    }
+  },
+  "download_size": 355106,
+  "features": {
+    "problem": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "problem_category": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "answer": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "answer_type": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 717055,
+  "splits": {
+    "eval": {
+      "name": "eval",
+      "num_bytes": 361949,
+      "num_examples": 900,
+      "dataset_name": "deepsearchqa"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

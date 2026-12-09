@@ -1,0 +1,110 @@
+{
+  "builder_name": "parquet",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "swe-bench_pro",
+  "dataset_size": 20446518,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/ScaleAI/SWE-bench_Pro@2d52cb3df914a3fcf80c7f66738b3a88ae37fc50/data/default/test-00000-of-00001.parquet": {
+      "num_bytes": 6511689,
+      "checksum": null
+    }
+  },
+  "download_size": 6511689,
+  "features": {
+    "repo": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "instance_id": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "base_commit": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "patch": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "test_patch": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "problem_statement": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "requirements": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "interface": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "repo_language": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "fail_to_pass": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "pass_to_pass": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "issue_specificity": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "issue_categories": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "before_repo_set_cmd": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "selected_test_files_to_run": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "dockerhub_tag": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "docker_image": {
+      "dtype": "string",
+      "_type": "Value"
+    },
+    "hard": {
+      "dtype": "bool",
+      "_type": "Value"
+    },
+    "version": {
+      "dtype": "string",
+      "_type": "Value"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 26958207,
+  "splits": {
+    "test": {
+      "name": "test",
+      "num_bytes": 20446518,
+      "num_examples": 642,
+      "dataset_name": "swe-bench_pro"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}

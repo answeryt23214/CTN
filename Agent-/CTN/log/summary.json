@@ -1,0 +1,16 @@
+{
+  "questions": 1,
+  "acceptorPassed": 0,
+  "proposerPassed": 1,
+  "note": "acceptorPassed 是纯模型对上标准答案的题数，proposerPassed 是插件那遍对上的题数。不能由此说是某一个插件导致答对或答错。",
+  "rows": [
+    {
+      "question": 1,
+      "category": "Politics & Government",
+      "acceptor": "f2a35d9dc71ee04353d55357819005a1370f08ae",
+      "proposer": "79232a558c571cb61551b39a4ace33d36fba9ea2",
+      "acceptorPassed": false,
+      "proposerPassed": true
+    }
+  ]
+}

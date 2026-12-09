@@ -1,0 +1,8 @@
+package: @earendil-works/pi-coding-agent
+version: 1.8.0
+node: v24.12.0
+agentDir: home
+sessionDir: home/sessions
+defaultTools: read, bash, edit, write
+
+The default tool list is DEFAULT_TOOL_NAMES in this installed build. Other built-in tools stay off until a later run names them. Launch with npm run pi so configuration and sessions stay in home and the user-level ~/.pi directory is left alone.

@@ -1,0 +1,12 @@
+{
+  "name": "lab-dsh",
+  "private": true,
+  "description": "Pinned DeepSeek Harness. DSH_HOME is this directory.",
+  "scripts": {
+    "dsh": "node ./run.mjs",
+    "deepsearch": "node --experimental-strip-types ./run-deepsearch.mjs"
+  },
+  "dependencies": {
+    "@deepseek-ai/dsh": "0.2.2-rc.5"
+  }
+}

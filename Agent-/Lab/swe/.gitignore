@@ -1,0 +1,6 @@
+# 运行产物：仓库工作区、题目缓存、每轮结果
+work/
+cache/
+runs/
+delivery/
+selfcheck/

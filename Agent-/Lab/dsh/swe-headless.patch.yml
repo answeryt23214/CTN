@@ -1,0 +1,12 @@
+# SWE 线的 headless 配置，叠在 baseline-headless.yml 之后。
+# 只关联网类插件：SWE 题面自带全部信息，不允许 agent 上网找原题的修复提交。
+- id: web
+  disabled: true
+- id: web-search-deepseek
+  disabled: true
+- id: web-deepseek-api
+  disabled: true
+- id: web-fetch-http
+  disabled: true
+- id: tool-web
+  disabled: true

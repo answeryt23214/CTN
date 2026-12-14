@@ -1,12 +1,12 @@
 import { spawnSync } from "node:child_process";
-import { copyFileSync, existsSync, mkdirSync, readFileSync, renameSync, writeFileSync } from "node:fs";
+import { copyFileSync, existsSync, mkdirSync, readFileSync, readdirSync, renameSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const here = import.meta.dirname;
 const lab = join(here, "..");
 const agentRoot = join(lab, "..");
 const ctn = join(agentRoot, "CTN");
-const manifest = JSON.parse(readFileSync(join(here, "questions-50.json"), "utf8"));
+const original = JSON.parse(readFileSync(join(here, "questions-50.json"), "utf8"));
 const dataset = JSON.parse(readFileSync(join(lab, "benchmark", "deepsearch_qa", "test", "deepsearch_qa.json"), "utf8")).eval;
 const adapters = {
   dsh: join(lab, "dsh", "run-one.mjs"),
@@ -25,20 +25,24 @@ async function main() {
   const resumeIndex = options.indexOf("--resume");
   const resumeValueIndex = resumeIndex >= 0 ? resumeIndex + 1 : -1;
   const resumeId = options[resumeValueIndex];
-  const allowedOptions = new Set(["--smoke", "--list", "--resume"]);
+  const supplement = options.includes("--supplement");
+  const allowedOptions = new Set(["--smoke", "--list", "--resume", "--supplement"]);
+  if (supplement && options.includes("--smoke")) throw new Error("Choose either --supplement or --smoke");
   if (!Object.hasOwn(adapters, agent) || options.some((option, index) =>
       (option === "--resume" && index !== resumeIndex) ||
       (index !== resumeValueIndex && !allowedOptions.has(option)) ||
       (index === resumeValueIndex && (!resumeId || option.startsWith("--"))))) {
-    throw new Error("用法：node run-batch.mjs dsh|pi [--smoke] [--list] [--resume <原运行编号>]");
+    throw new Error("用法：node run-batch.mjs dsh|pi [--smoke | --supplement] [--list] [--resume <原运行编号>]");
   }
   if (resumeId && options.includes("--smoke")) {
     throw new Error("--resume 不能和 --smoke 一起使用");
   }
 
-  if (manifest.length !== 50 || new Set(manifest).size !== 50) {
+  if (original.length !== 50 || new Set(original).size !== 50) {
     throw new Error("题单必须包含 50 个不同的原题号");
   }
+  // The replacement questions are the last seven entries in the paired manifest.
+  const manifest = supplement ? original.slice(-7) : original;
   const selected = options.includes("--smoke") ? manifest.slice(0, 1) : manifest;
   for (const question of manifest) {
     const item = dataset[question - 1];
@@ -77,10 +81,11 @@ async function main() {
   if (!/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(runId)) {
     throw new Error("运行编号格式无效");
   }
-  const output = join(here, "results", agent, runId);
+  const output = supplement ? join(here, "results", agent, "supplement", runId) : join(here, "results", agent, runId);
   if (resumeId && !existsSync(join(output, "summary.json"))) {
     throw new Error("找不到该轮实验汇总：" + output);
   }
+  if (supplement) console.error("Run ID: " + runId);
   const tasks = join(output, "tasks");
   mkdirSync(tasks, { recursive: true });
   let rows = [];
@@ -169,6 +174,10 @@ async function main() {
     if (result.status !== 0 || !isComplete(row)) {
       row.error = result.error?.message ?? "CTN 没有生成两边的有效评分";
     }
+    if (supplement && !row.error) {
+      row.review = reviewContexts(proposerDir, item);
+      if (row.review.length) console.error("Review q" + question + ": " + row.review.length + " tool outputs flagged");
+    }
     const existingIndex = rows.findIndex((entry) => entry.question === question);
     if (existingIndex >= 0) rows[existingIndex] = row;
     else rows.push(row);
@@ -194,6 +203,34 @@ async function main() {
     throw new Error("仍有未完成的题：" + incomplete.join(", ") + "。续跑编号：" + runId + "。结果目录：" + output);
   }
   console.log("结果目录：" + output);
+}
+
+function reviewContexts(dir, item) {
+  const folder = join(dir, "context");
+  if (!existsSync(folder)) return [];
+  const normalize = (s) => s.normalize("NFKC").toLowerCase().replace(/[^\p{L}\p{N}]/gu, "");
+  const question = normalize(item.problem);
+  const parts = item.answer_type === "Set Answer" ? item.answer.split(",") : [item.answer];
+  const answers = parts.map(normalize).filter(Boolean);
+  const flags = [];
+  for (const file of readdirSync(folder)) {
+    if (!file.endsWith(".txt")) continue;
+    const raw = readFileSync(join(folder, file), "utf8");
+    const text = normalize(raw);
+    const reasons = [];
+    if (/deep[\s_-]*search[\s_-]*qa|\bdsqa\b|dsqa_|fineverify|golden[_ ]?answers?|problem_category|answer_type|--ground-truth|eval\.jsonl/i.test(raw)) {
+      reasons.push("benchmark-reference");
+    }
+    if (/q\d+-(?:proposer|acceptor)|proposerScore|acceptorScore|answeryt23214\/CTN|(?:dsh|pi)-50-(?:summary|records)|[\\/]results[\\/](?:pi|dsh)[\\/]/i.test(raw)) {
+      reasons.push("prior-run-reference");
+    }
+    if (answers.length && answers.every((answer) => text.includes(answer)) &&
+        (text.includes(question) || /["'](?:golden_answers?|answer)["']\s*:/i.test(raw))) {
+      reasons.push("possible-answer-key");
+    }
+    if (reasons.length) flags.push({ file, reasons });
+  }
+  return flags;
 }
 
 function isComplete(row) {

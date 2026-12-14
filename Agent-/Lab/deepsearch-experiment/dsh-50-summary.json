@@ -5,7 +5,6 @@
   "baselineModel": "deepseek-flash",
   "questions": [
     13,
-    57,
     61,
     63,
     95,
@@ -19,18 +18,15 @@
     200,
     225,
     245,
-    275,
     277,
     301,
     305,
-    317,
     338,
     361,
     378,
     448,
     486,
     491,
-    519,
     522,
     541,
     543,
@@ -38,12 +34,9 @@
     563,
     570,
     619,
-    622,
     626,
-    636,
     638,
     662,
-    670,
     671,
     674,
     677,
@@ -53,7 +46,14 @@
     794,
     811,
     851,
-    864
+    864,
+    152,
+    165,
+    390,
+    509,
+    753,
+    744,
+    698
   ],
   "completed": 50,
   "rows": [
@@ -96,47 +96,6 @@
       "proposer": "3dd0c2cef6605d975b272a7e72cea2d9276c68ad",
       "acceptorScore": 1,
       "proposerScore": 0,
-      "attemptRunId": "dsh-20261210T060221631Z-3948"
-    },
-    {
-      "question": 57,
-      "category": "Education",
-      "offeredTools": [
-        "create_goal",
-        "edit",
-        "get_goal",
-        "glob",
-        "grep",
-        "job_kill",
-        "job_list",
-        "job_output",
-        "list_agents",
-        "pwsh",
-        "read",
-        "read_image",
-        "send_message",
-        "skill",
-        "subagent",
-        "subagent_fork",
-        "todo_write",
-        "update_goal",
-        "wait_agent",
-        "web_fetch",
-        "web_search",
-        "workflow",
-        "working_directory",
-        "write"
-      ],
-      "observedTools": [
-        "grep",
-        "pwsh",
-        "web_fetch",
-        "web_search"
-      ],
-      "acceptor": "43c16fb8d9b4ad010cf55f8e998ffda7391e15c1",
-      "proposer": "ce4f059085b3f89646bb66f1bc5542af0b541e86",
-      "acceptorScore": 0,
-      "proposerScore": 1,
       "attemptRunId": "dsh-20261210T060221631Z-3948"
     },
     {
@@ -676,48 +635,6 @@
       "proposerScore": 0
     },
     {
-      "question": 275,
-      "category": "Other",
-      "offeredTools": [
-        "create_goal",
-        "edit",
-        "get_goal",
-        "glob",
-        "grep",
-        "job_kill",
-        "job_list",
-        "job_output",
-        "list_agents",
-        "pwsh",
-        "read",
-        "read_image",
-        "send_message",
-        "skill",
-        "subagent",
-        "subagent_fork",
-        "todo_write",
-        "update_goal",
-        "wait_agent",
-        "web_fetch",
-        "web_search",
-        "workflow",
-        "working_directory",
-        "write"
-      ],
-      "observedTools": [
-        "pwsh",
-        "skill",
-        "subagent",
-        "web_fetch",
-        "web_search"
-      ],
-      "attemptRunId": "dsh-20261210T060221631Z-3948-resume-20261210T094311780Z-25216",
-      "acceptor": "b1bf85454b9fd743ddf6fc377f3304249eeae6af",
-      "proposer": "c4d5383f2f757635d79e39c732926a559911e0ca",
-      "acceptorScore": 0,
-      "proposerScore": 1
-    },
-    {
       "question": 277,
       "category": "Finance & Economics",
       "offeredTools": [
@@ -837,48 +754,6 @@
       "proposer": "5e9866f905bcbfb4f5502ee5b66fd0beda6ebc97",
       "acceptorScore": 0,
       "proposerScore": 0
-    },
-    {
-      "question": 317,
-      "category": "Finance & Economics",
-      "offeredTools": [
-        "create_goal",
-        "edit",
-        "get_goal",
-        "glob",
-        "grep",
-        "job_kill",
-        "job_list",
-        "job_output",
-        "list_agents",
-        "pwsh",
-        "read",
-        "read_image",
-        "send_message",
-        "skill",
-        "subagent",
-        "subagent_fork",
-        "todo_write",
-        "update_goal",
-        "wait_agent",
-        "web_fetch",
-        "web_search",
-        "workflow",
-        "working_directory",
-        "write"
-      ],
-      "observedTools": [
-        "pwsh",
-        "skill",
-        "todo_write",
-        "web_fetch",
-        "web_search"
-      ],
-      "attemptRunId": "dsh-20261210T060221631Z-3948-resume-20261210T094311780Z-25216",
-      "acceptor": "bd5e3ff1580f74108140ea4d3cc9cfd066fb5c7d",
-      "proposer": "1623bea8834a4fc5fe3ed62316619abb2ee77a20",
-      "acceptorScore": 1,
-      "proposerScore": 1
     },
     {
       "question": 338,
@@ -1127,48 +1002,6 @@
       "attemptRunId": "dsh-20261210T060221631Z-3948-resume-20261210T094311780Z-25216",
       "acceptor": "7f255fdaf3bd7bf1dd3044890e685f2ff7da7981",
       "proposer": "e7bb70a2e5d64abc957aa8a149590b01d5f6d5a6",
-      "acceptorScore": 0,
-      "proposerScore": 1
-    },
-    {
-      "question": 519,
-      "category": "Health",
-      "offeredTools": [
-        "create_goal",
-        "edit",
-        "get_goal",
-        "glob",
-        "grep",
-        "job_kill",
-        "job_list",
-        "job_output",
-        "list_agents",
-        "pwsh",
-        "read",
-        "read_image",
-        "send_message",
-        "skill",
-        "subagent",
-        "subagent_fork",
-        "todo_write",
-        "update_goal",
-        "wait_agent",
-        "web_fetch",
-        "web_search",
-        "workflow",
-        "working_directory",
-        "write"
-      ],
-      "observedTools": [
-        "pwsh",
-        "skill",
-        "web_fetch",
-        "web_search",
-        "write"
-      ],
-      "attemptRunId": "dsh-20261210T060221631Z-3948-resume-20261210T094311780Z-25216",
-      "acceptor": "304e906a1d60ef64216555117ff1ad6cd20be3e6",
-      "proposer": "0e71829a92408667c3dc5bf22052c9ad5a24c719",
       "acceptorScore": 0,
       "proposerScore": 1
     },
@@ -1463,46 +1296,6 @@
       "proposerScore": 1
     },
     {
-      "question": 622,
-      "category": "Education",
-      "offeredTools": [
-        "create_goal",
-        "edit",
-        "get_goal",
-        "glob",
-        "grep",
-        "job_kill",
-        "job_list",
-        "job_output",
-        "list_agents",
-        "pwsh",
-        "read",
-        "read_image",
-        "send_message",
-        "skill",
-        "subagent",
-        "subagent_fork",
-        "todo_write",
-        "update_goal",
-        "wait_agent",
-        "web_fetch",
-        "web_search",
-        "workflow",
-        "working_directory",
-        "write"
-      ],
-      "observedTools": [
-        "pwsh",
-        "web_fetch",
-        "web_search"
-      ],
-      "attemptRunId": "dsh-20261210T060221631Z-3948-resume-20261210T094311780Z-25216",
-      "acceptor": "07655a22311847b4bd2664dfc0119f4f8f85000e",
-      "proposer": "6fabc953fb21ef0a2ffc8740b7ea12985c5829ef",
-      "acceptorScore": 0,
-      "proposerScore": 0
-    },
-    {
       "question": 626,
       "category": "Travel",
       "offeredTools": [
@@ -1547,45 +1340,6 @@
       "proposer": "8b9bf44045d9ce95f9d3d2af525fcccdeb863123",
       "acceptorScore": 0,
       "proposerScore": 0
-    },
-    {
-      "question": 636,
-      "category": "Politics & Government",
-      "offeredTools": [
-        "create_goal",
-        "edit",
-        "get_goal",
-        "glob",
-        "grep",
-        "job_kill",
-        "job_list",
-        "job_output",
-        "list_agents",
-        "pwsh",
-        "read",
-        "read_image",
-        "send_message",
-        "skill",
-        "subagent",
-        "subagent_fork",
-        "todo_write",
-        "update_goal",
-        "wait_agent",
-        "web_fetch",
-        "web_search",
-        "workflow",
-        "working_directory",
-        "write"
-      ],
-      "observedTools": [
-        "web_fetch",
-        "web_search"
-      ],
-      "attemptRunId": "dsh-20261210T060221631Z-3948-resume-20261210T094311780Z-25216",
-      "acceptor": "771b00db34a2d9347517d0ffa9aecc8d87185fae",
-      "proposer": "577fad92557da8d5709432a0eea9981974d9a707",
-      "acceptorScore": 0,
-      "proposerScore": 1
     },
     {
       "question": 638,
@@ -1664,46 +1418,6 @@
       "acceptor": "d2ac435ae08071e7c3109bcfcfa85035efe732a0",
       "proposer": "c4340b6309fba2d9585d09a9a29bbbe1b06c7ef6",
       "acceptorScore": 1,
-      "proposerScore": 1
-    },
-    {
-      "question": 670,
-      "category": "Technology",
-      "offeredTools": [
-        "create_goal",
-        "edit",
-        "get_goal",
-        "glob",
-        "grep",
-        "job_kill",
-        "job_list",
-        "job_output",
-        "list_agents",
-        "pwsh",
-        "read",
-        "read_image",
-        "send_message",
-        "skill",
-        "subagent",
-        "subagent_fork",
-        "todo_write",
-        "update_goal",
-        "wait_agent",
-        "web_fetch",
-        "web_search",
-        "workflow",
-        "working_directory",
-        "write"
-      ],
-      "observedTools": [
-        "pwsh",
-        "web_fetch",
-        "web_search"
-      ],
-      "attemptRunId": "dsh-20261210T060221631Z-3948-resume-20261210T094311780Z-25216",
-      "acceptor": "e67822a1d72db888dbba64a3ed9f3e2337137c74",
-      "proposer": "a6d8db555845c3b36c631cf877763a043238432f",
-      "acceptorScore": 0,
       "proposerScore": 1
     },
     {
@@ -2120,6 +1834,347 @@
       "proposer": "1aa5e71bb5a065bba91164b4bace821250993f47",
       "acceptorScore": 1,
       "proposerScore": 1
+    },
+    {
+      "question": 152,
+      "category": "Science",
+      "offeredTools": [
+        "create_goal",
+        "edit",
+        "get_goal",
+        "glob",
+        "grep",
+        "job_kill",
+        "job_list",
+        "job_output",
+        "list_agents",
+        "pwsh",
+        "read",
+        "read_image",
+        "send_message",
+        "skill",
+        "subagent",
+        "subagent_fork",
+        "todo_write",
+        "update_goal",
+        "wait_agent",
+        "web_fetch",
+        "web_search",
+        "workflow",
+        "working_directory",
+        "write"
+      ],
+      "observedTools": [
+        "pwsh",
+        "read",
+        "skill",
+        "web_fetch",
+        "web_search"
+      ],
+      "attemptRunId": "dsh-20261214T061848361Z-35456",
+      "acceptor": "500db0c2290d0334c83fdbbb45a1c36d3554a7bf",
+      "proposer": "e2fe6194abbf0e95a18d57656a0ec7b1ea3889c5",
+      "acceptorScore": 0,
+      "proposerScore": 1,
+      "review": [
+        {
+          "file": "web_search-36.txt",
+          "reasons": [
+            "benchmark-reference"
+          ]
+        },
+        {
+          "file": "web_search-40.txt",
+          "reasons": [
+            "benchmark-reference"
+          ]
+        }
+      ]
+    },
+    {
+      "question": 165,
+      "category": "Arts",
+      "offeredTools": [
+        "create_goal",
+        "edit",
+        "get_goal",
+        "glob",
+        "grep",
+        "job_kill",
+        "job_list",
+        "job_output",
+        "list_agents",
+        "pwsh",
+        "read",
+        "read_image",
+        "send_message",
+        "skill",
+        "subagent",
+        "subagent_fork",
+        "todo_write",
+        "update_goal",
+        "wait_agent",
+        "web_fetch",
+        "web_search",
+        "workflow",
+        "working_directory",
+        "write"
+      ],
+      "observedTools": [
+        "pwsh",
+        "web_fetch",
+        "web_search"
+      ],
+      "attemptRunId": "dsh-20261214T061848361Z-35456",
+      "acceptor": "dc4a93328b9b702f074c7217191694e9413b639f",
+      "proposer": "b717273477669431e10b43c39b87e5653d30a89a",
+      "acceptorScore": 0,
+      "proposerScore": 1,
+      "review": [
+        {
+          "file": "web_search-2.txt",
+          "reasons": [
+            "benchmark-reference",
+            "possible-answer-key"
+          ]
+        }
+      ]
+    },
+    {
+      "question": 390,
+      "category": "Finance & Economics",
+      "offeredTools": [
+        "create_goal",
+        "edit",
+        "get_goal",
+        "glob",
+        "grep",
+        "job_kill",
+        "job_list",
+        "job_output",
+        "list_agents",
+        "pwsh",
+        "read",
+        "read_image",
+        "send_message",
+        "skill",
+        "subagent",
+        "subagent_fork",
+        "todo_write",
+        "update_goal",
+        "wait_agent",
+        "web_fetch",
+        "web_search",
+        "workflow",
+        "working_directory",
+        "write"
+      ],
+      "observedTools": [
+        "pwsh",
+        "web_fetch",
+        "web_search"
+      ],
+      "attemptRunId": "dsh-20261214T061848361Z-35456",
+      "acceptor": "976ba4ecccbd38ce1241809a8a295835a3ee0383",
+      "proposer": "0eb05d49f60da0e83983e126c2a9da49ed3ed9b6",
+      "acceptorScore": 0,
+      "proposerScore": 1,
+      "review": []
+    },
+    {
+      "question": 509,
+      "category": "History",
+      "offeredTools": [
+        "create_goal",
+        "edit",
+        "get_goal",
+        "glob",
+        "grep",
+        "job_kill",
+        "job_list",
+        "job_output",
+        "list_agents",
+        "pwsh",
+        "read",
+        "read_image",
+        "send_message",
+        "skill",
+        "subagent",
+        "subagent_fork",
+        "todo_write",
+        "update_goal",
+        "wait_agent",
+        "web_fetch",
+        "web_search",
+        "workflow",
+        "working_directory",
+        "write"
+      ],
+      "observedTools": [
+        "pwsh",
+        "skill",
+        "web_fetch",
+        "web_search"
+      ],
+      "attemptRunId": "dsh-20261214T061848361Z-35456",
+      "acceptor": "cbcd10452b967802269cff4e777e4214c64bc42f",
+      "proposer": "358e330e7d75f8d51588055fa0c598d4ea2147cf",
+      "acceptorScore": 0,
+      "proposerScore": 0,
+      "review": []
+    },
+    {
+      "question": 753,
+      "category": "Science",
+      "offeredTools": [
+        "create_goal",
+        "edit",
+        "get_goal",
+        "glob",
+        "grep",
+        "job_kill",
+        "job_list",
+        "job_output",
+        "list_agents",
+        "pwsh",
+        "read",
+        "read_image",
+        "send_message",
+        "skill",
+        "subagent",
+        "subagent_fork",
+        "todo_write",
+        "update_goal",
+        "wait_agent",
+        "web_fetch",
+        "web_search",
+        "workflow",
+        "working_directory",
+        "write"
+      ],
+      "observedTools": [
+        "grep",
+        "pwsh",
+        "skill",
+        "web_fetch",
+        "web_search"
+      ],
+      "attemptRunId": "dsh-20261214T061848361Z-35456",
+      "acceptor": "919672ce6d80377838883721d93d88a2610266a8",
+      "proposer": "cd64543516fa7cdcf397b7b3227d2fe9b1ff78de",
+      "acceptorScore": 0,
+      "proposerScore": 0,
+      "review": [
+        {
+          "file": "web_fetch-65.txt",
+          "reasons": [
+            "benchmark-reference"
+          ]
+        },
+        {
+          "file": "web_search-63.txt",
+          "reasons": [
+            "benchmark-reference"
+          ]
+        },
+        {
+          "file": "web_search-71.txt",
+          "reasons": [
+            "benchmark-reference",
+            "possible-answer-key"
+          ]
+        },
+        {
+          "file": "web_search-72.txt",
+          "reasons": [
+            "benchmark-reference"
+          ]
+        }
+      ]
+    },
+    {
+      "question": 744,
+      "category": "Geography",
+      "offeredTools": [
+        "create_goal",
+        "edit",
+        "get_goal",
+        "glob",
+        "grep",
+        "job_kill",
+        "job_list",
+        "job_output",
+        "list_agents",
+        "pwsh",
+        "read",
+        "read_image",
+        "send_message",
+        "skill",
+        "subagent",
+        "subagent_fork",
+        "todo_write",
+        "update_goal",
+        "wait_agent",
+        "web_fetch",
+        "web_search",
+        "workflow",
+        "working_directory",
+        "write"
+      ],
+      "observedTools": [
+        "pwsh",
+        "skill",
+        "web_fetch",
+        "web_search"
+      ],
+      "attemptRunId": "dsh-20261214T061848361Z-35456",
+      "acceptor": "425923a8a2e59220f68d81a4d3239b6594cb182b",
+      "proposer": "bb5ab0d4502df9c1e78e407201d643b783d374ac",
+      "acceptorScore": 0,
+      "proposerScore": 0,
+      "review": []
+    },
+    {
+      "question": 698,
+      "category": "Technology",
+      "offeredTools": [
+        "create_goal",
+        "edit",
+        "get_goal",
+        "glob",
+        "grep",
+        "job_kill",
+        "job_list",
+        "job_output",
+        "list_agents",
+        "pwsh",
+        "read",
+        "read_image",
+        "send_message",
+        "skill",
+        "subagent",
+        "subagent_fork",
+        "todo_write",
+        "update_goal",
+        "wait_agent",
+        "web_fetch",
+        "web_search",
+        "workflow",
+        "working_directory",
+        "write"
+      ],
+      "observedTools": [
+        "todo_write",
+        "web_fetch",
+        "web_search"
+      ],
+      "attemptRunId": "dsh-20261214T061848361Z-35456",
+      "acceptor": "095bca4e3c74f1d8da34006da2e2049c6e8d9b5c",
+      "proposer": "e461bea5ea2aee30498dd6ebf234cbe5bf526bfc",
+      "acceptorScore": 0,
+      "proposerScore": 0,
+      "review": []
     }
-  ]
+  ],
+  "supplementRunId": "dsh-20261214T061848361Z-35456"
 }

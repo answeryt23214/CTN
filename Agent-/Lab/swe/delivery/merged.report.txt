@@ -1,0 +1,18 @@
+读入 150 行（来自 1 个文件）
+
+[配对完整性]
+  [domain] swe-bench-pro  harness=['dsh', 'pi']
+    - dsh: 50 题
+    - pi: 50 题
+    配对 dsh × pi: 交集 50 题，仅 dsh 0 题，仅 pi 0 题
+
+[重复]
+  无
+
+[冲突]（同主键但指标不同，不自动平均，交导师判定）
+  无
+
+[acceptor 重复]（同题同模型被跑了两遍，可只保留一份）
+  无
+
+[输出] 去重后 150 行 → D:\agent_model_harness\CTN\Agent-\Lab\swe\delivery\merged.index.jsonl

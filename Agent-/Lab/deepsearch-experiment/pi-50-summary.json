@@ -1,0 +1,971 @@
+{
+  "agent": "pi",
+  "runId": "pi-20261213T034015451Z-26164",
+  "baselineModel": "deepseek-flash",
+  "piModel": "deepseek-flash",
+  "questions": [
+    13,
+    57,
+    61,
+    63,
+    95,
+    97,
+    120,
+    138,
+    156,
+    159,
+    176,
+    191,
+    200,
+    225,
+    245,
+    275,
+    277,
+    301,
+    305,
+    317,
+    338,
+    361,
+    378,
+    448,
+    486,
+    491,
+    519,
+    522,
+    541,
+    543,
+    547,
+    563,
+    570,
+    619,
+    622,
+    626,
+    636,
+    638,
+    662,
+    670,
+    671,
+    674,
+    677,
+    717,
+    741,
+    791,
+    794,
+    811,
+    851,
+    864
+  ],
+  "completed": 50,
+  "rows": [
+    {
+      "question": 13,
+      "category": "Finance & Economics",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "1fc059dce9997ce497a5da6d504e3f04a9cf1ce4",
+      "proposer": "938d1c9ce7d4febefaf049297d1e5e4a9e33554e",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 57,
+      "category": "Education",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "0ec5f0feb24346545b7380e954c905abcaebbec9",
+      "proposer": "90999914256ad388a6b6a57c12536f7100e89b92",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 61,
+      "category": "Science",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "a985f05e58c17d83a65b099a504f044beb706210",
+      "proposer": "d079ff7823e146c4cacc403b5168ada15dceda11",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 63,
+      "category": "Finance & Economics",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "d8e80ffa793bfad19a1a83c2dfa7f1f9d45d6bad",
+      "proposer": "32cca64667179ac802c3685ebf21f348c03b2416",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 95,
+      "category": "Health",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "5ccf4e48c73ff0017e1e72d33c86abe38403bfa6",
+      "proposer": "8bb874be2db6399770f1c31f1a75ba6a4d491123",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 97,
+      "category": "Politics & Government",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "440af0b5159958ea47a311a6d51f6951a64248b2",
+      "proposer": "256454f6f222c58aea894d765e34fd69951e56d9",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 120,
+      "category": "Politics & Government",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "581e96faa6eb3c2583d4c49319d6aacf3bb5221a",
+      "proposer": "f5f12bced45d7af50ae6a3e98486cab61e1ad0bf",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 138,
+      "category": "Science",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "93f2891ed97a046d4d0543e75197766924befa8c",
+      "proposer": "f37ad15833dc04951c24be9e57da9f18ba627da6",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 156,
+      "category": "Health",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "15e631b8deb27855381095926aca55a285437aa4",
+      "proposer": "f486bcc9798308cd8c4c0c1efbf5a195adce64d6",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 159,
+      "category": "Geography",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "5ebc4aa0e94bc9c0becf81490bfc82c0ad797f6c",
+      "proposer": "5d5eb9cd3af3ba07493ad783ced7b679d86654e3",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 176,
+      "category": "Other",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "8eb0fbecdee6620b9c2f53ab0282ba9949d93888",
+      "proposer": "597f6322f8293f49a7dedc712b9fb65dffec25e1",
+      "acceptorScore": 1,
+      "proposerScore": 0
+    },
+    {
+      "question": 191,
+      "category": "Geography",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "f3742ccc2f10f5726e75cd6404d9407d0f35d712",
+      "proposer": "0fb9eaf62438e8ad9e64901be738fc2114fabe2f",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 200,
+      "category": "Politics & Government",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "8c3f95a6d2ded3460f3c14501916da163ebfacf7",
+      "proposer": "347c28595fd9e38cd7eb5bd2e6662e6901341ca0",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 225,
+      "category": "Science",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "aab522ffba1d966795c1e5cd2b4c33970083a732",
+      "proposer": "403e04d8adbefad5c54d06e61c981c4b397391da",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 245,
+      "category": "Science",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "a899f5c6391fb15d6ac435a2157f267221cb1090",
+      "proposer": "3106025831d2177a568411a5057263def15be3f8",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 275,
+      "category": "Other",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "8d8c88a77fabdb0755a0cfdb2d75a8eb51671068",
+      "proposer": "56d564aeb31d94fcb7ea7eb1e9062847ee257977",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 277,
+      "category": "Finance & Economics",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "da7b8cb62cea26f024a1371420b2f1a0e72ec13f",
+      "proposer": "dd5c51d99e15346883e7f5cf2cd2b86119b23c6c",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 301,
+      "category": "Science",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "82687bbc4a679e971e0de20214ee61a1a8573e74",
+      "proposer": "ce9dee345506f97e42e9e9cb72a5df4a45b064b3",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 305,
+      "category": "Politics & Government",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "15fa0610ecc6f3ad88418a92f8c8ebed70b945ff",
+      "proposer": "96f74f8ac09f41bb04753322572015fb09fa58a3",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 317,
+      "category": "Finance & Economics",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "6e24be2709cfcef938357c5e0ca7cbccada3cc0f",
+      "proposer": "691dec131877622be16d13817d629f0b155841db",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 338,
+      "category": "Politics & Government",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "c11feb9bea82c8ea7bf333d91db8ffef0aa366c3",
+      "proposer": "fb9a95621dbd499b09334ca16cf0a8584d782a66",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 361,
+      "category": "Health",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "83fd2127bb622be35fb6737e393e190fb619ed81",
+      "proposer": "cc344aab4418052ae1d2f4aacf391a8d7f16e629",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 378,
+      "category": "Other",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "d29336f3221455cffaab6f000c8fd6e8bebf12e0",
+      "proposer": "bf8e2028406a057beda0af62f68b2f139fee4b4b",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 448,
+      "category": "Geography",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "ff7d00940740d5c83f2e2cce1bef72de0d14efb8",
+      "proposer": "af6bd09a12ef0039d751e278c61b25d78929c985",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 486,
+      "category": "Health",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "9bedf907f6ead45b370a47ff77b50ab9a5f29e88",
+      "proposer": "a05feb8482fe82aafee3408acd0091b86273f954",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 491,
+      "category": "Health",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "44743e1b10b5eddb65cb1b8744eebfc3289bfe4e",
+      "proposer": "801f3dad9704a370a4d7e34768bfb0b125818cd2",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 519,
+      "category": "Health",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "8c99336ca616d3b6028a4827809991e073b7a6ee",
+      "proposer": "f4c0c897f6f581b78965ffc374d4f3aecadc9b1a",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 522,
+      "category": "Geography",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "a655ba19c9b96967a44f949fb91fc7fda68ffee9",
+      "proposer": "2cf7eb691b7446a3fc30e9b8336bfabc5ed690de",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 541,
+      "category": "Politics & Government",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "f16af5c6de9e38f20eb34d86d00cc52d8eed091b",
+      "proposer": "c5085fad018db12f814ff3b49a2158d768e2077c",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 543,
+      "category": "History",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "b7192e71eb4b7c58fb7ebc83cd20ee6ebee08684",
+      "proposer": "d0c4c0e49a3de22cd69ab7134691c9730a46591d",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 547,
+      "category": "Science",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "c96e819e88721b7b9ddce1596b39187d7a3c7200",
+      "proposer": "00fb319b503bf5a925b253e4d2c303add6c72ba3",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 563,
+      "category": "Arts",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read",
+        "write"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "63518e139e90027d3939591a38cfbb8052cbdf6a",
+      "proposer": "2a9f86af25bf022d52e1069735cb23118a1c0fc1",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 570,
+      "category": "Arts",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "227d53e92b4979c73078c5e6b1689b55da04a8fe",
+      "proposer": "752dafb9d970cd6fef36e46e71c30280517994c4",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 619,
+      "category": "Politics & Government",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "1a8ff57ecf782a3f9e18491c35e490371591193d",
+      "proposer": "18ae14ac88fffbe010bd0701aea194336ca709ed",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 622,
+      "category": "Education",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "77708c9d6dc82897d66ad9553b0964296be292b8",
+      "proposer": "69606f11e41f4a2c083f060e55b895de1106a3f5",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 626,
+      "category": "Travel",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "cd41364337587223c5053197c9ef0733d53fec77",
+      "proposer": "7e802321528a4cd9c0b78ca7914876d39e94b070",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 636,
+      "category": "Politics & Government",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "cde9fb7d0b6c15610eb7bcb4da833086df03b007",
+      "proposer": "918ff33372d7f699933796798d52c49a1c1b1985",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 638,
+      "category": "Other",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "3528c261e3a7f98e16e1bf171fbadac72ffd73a1",
+      "proposer": "14df68056e5b46be97c0a8335c9d2a0c0c64eb0e",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 662,
+      "category": "Media & Entertainment",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "4e81bfc02a6a013b420e97b3c6fb7807759dfd62",
+      "proposer": "5cfa96bd4af14cc9ce12e14623cea18b5df79e4c",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 670,
+      "category": "Technology",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "b9e378dbd3eb752a873bd45df42d522460140643",
+      "proposer": "26c6c031345ccc72d0e11eba60538774b4d43ad6",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 671,
+      "category": "Politics & Government",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "c726f4a37fc4e2bd4053c354c09cdcfba417a7d0",
+      "proposer": "87438d833509526b2fe6c1232bb2337d54a9dc12",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 674,
+      "category": "History",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "c5f9f7be5e4ebfd0046971fdf555e54e50b2125b",
+      "proposer": "2a1d3e32d516ca3ccea21f426687fe566c5638d5",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 677,
+      "category": "Geography",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash",
+        "read"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "294d8166a193f0e60fc38dd5d880897bde78d080",
+      "proposer": "e12817554ce2385b79b0f3f729b7fc788437347b",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 717,
+      "category": "Technology",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "8eeda6f5c76689cd3fa67828f1a2b6e255274063",
+      "proposer": "31534c96d461e5b13fccc4d5fd45ea2eea8a4c17",
+      "acceptorScore": 0,
+      "proposerScore": 0
+    },
+    {
+      "question": 741,
+      "category": "Travel",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "093beab3b9cd9e32f976fde1f9b9e62f35cc8657",
+      "proposer": "46256bc5174bd0315f5a91639016a350cfb892ff",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 791,
+      "category": "Finance & Economics",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "4c90f5197f1ac55c4f224b0beabac6f11f941fbd",
+      "proposer": "1a3576b509351e975346ad7765d6fee6ccfb4b1c",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 794,
+      "category": "Finance & Economics",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "45c441e462f6b0e8744765c101f4c197b983d981",
+      "proposer": "00d262979e5552059296f0ffffc930766f05e85b",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 811,
+      "category": "Politics & Government",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "66b40bc15a5e01cfe920fa8a87a4051dee7fbd35",
+      "proposer": "d0e0d65e767dcbb81b02b268db5a64e30043b0be",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    },
+    {
+      "question": 851,
+      "category": "Education",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "67fc1b5fc74bbace01c82e2dec928d2675ec9219",
+      "proposer": "0ffb097ce289b136af9f8caf891e2119e9cfcdc2",
+      "acceptorScore": 0,
+      "proposerScore": 1
+    },
+    {
+      "question": 864,
+      "category": "Geography",
+      "offeredTools": [
+        "read",
+        "bash",
+        "edit",
+        "write"
+      ],
+      "observedTools": [
+        "bash"
+      ],
+      "attemptRunId": "pi-20261213T034015451Z-26164",
+      "acceptor": "b24513dfbd8263335643620827922415cfee6ceb",
+      "proposer": "799be5a3825ed4be8d832df1df24742c3e52969c",
+      "acceptorScore": 1,
+      "proposerScore": 1
+    }
+  ]
+}

@@ -5,4 +5,6 @@ __pycache__/
 *.log
 CTN/store/
 CTN/log/*.jsonl
+CTN/log/*/
+CTN/runs/
 Lab/dsh/deepsearch-work/

@@ -12,7 +12,7 @@ function emptyFile(path: string): void {
   }
 }
 
-export function initStore(): void {
+export function initStore(quiet=false): void {
   const store = mainStoreDir();
   mkdirSync(join(store, "context"), { recursive: true });
 emptyFile(join(store, "context", ".gitkeep"));
@@ -35,22 +35,21 @@ if (!existsSync(join(store, "meta.json"))) {
 }
 
 if (existsSync(join(store, ".git"))) {
-  console.log("store 已经是独立的 git 仓库。");
-  process.exit(0);
+  if (!quiet) console.log("store 已经是独立的 git 仓库。");
+  return;
 }
 
 const result = spawnSync("git", ["init"], { cwd: store, encoding: "utf8" });
 if (result.error) {
-  console.error(result.error.message);
-  process.exit(1);
+  throw result.error;
 }
-if (result.stdout) {
+if (!quiet && result.stdout) {
   process.stdout.write(result.stdout);
 }
   if (result.stderr) {
     process.stderr.write(result.stderr);
   }
-  process.exit(result.status ?? 1);
+  if(result.status!==0) throw Error(result.stderr || "git init failed");
 }
 
 const entry = process.argv[1];

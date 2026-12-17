@@ -1,0 +1,452 @@
+[
+  {
+    "question": "q01",
+    "instance_id": "instance_NodeBB__NodeBB-b1f9ad5534bb3a44dab5364f659876a4b7fe34c1-vnan",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "51c7c20b2323cb44642d56fff68f665c276b9031",
+    "finished_at": "2026-12-13T07:28:03.776Z"
+  },
+  {
+    "question": "q02",
+    "instance_id": "instance_NodeBB__NodeBB-f9ce92df988db7c1ae55d9ef96d247d27478bc70-vf2cf3cbd463b7ad942381f1c6d077626485a1e9e",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "8794149d422c0f97bd4fa6b0695fe48aaedd1784",
+    "finished_at": "2026-12-13T07:38:42.056Z"
+  },
+  {
+    "question": "q03",
+    "instance_id": "instance_ansible__ansible-5c225dc0f5bfa677addeac100a8018df3f3a9db1-v173091e2e36d38c978002990795f66cfc0af30ad",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "b9f85310b1318089275d7411b45312626cf82214",
+    "finished_at": "2026-12-13T07:41:10.253Z"
+  },
+  {
+    "question": "q04",
+    "instance_id": "instance_ansible__ansible-77658704217d5f166404fc67997203c25381cb6e-v390e508d27db7a51eece36bb6d9698b63a5b638a",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "59106809fcc7a8302c2b749a63a8d3d4bc366744",
+    "finished_at": "2026-12-13T07:51:43.024Z"
+  },
+  {
+    "question": "q05",
+    "instance_id": "instance_ansible__ansible-935528e22e5283ee3f63a8772830d3d01f55ed8c-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "3d71d098a3fdcd08a3f0def87a4baf40122df0ac",
+    "finished_at": "2026-12-13T08:00:17.524Z"
+  },
+  {
+    "question": "q06",
+    "instance_id": "instance_ansible__ansible-949c503f2ef4b2c5d668af0492a5c0db1ab86140-v0f01c69f1e2528b935359cfe578530722bca2c59",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "083855d464fdd489349dd322b276d882e1400dbe",
+    "finished_at": "2026-12-13T08:14:39.819Z"
+  },
+  {
+    "question": "q07",
+    "instance_id": "instance_ansible__ansible-bec27fb4c0a40c5f8bbcf26a475704227d65ee73-v30a923fb5c164d6cd18280c02422f75e611e8fb2",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "43abf4d1b7281d62cd394539bfd42cd892e94eea",
+    "finished_at": "2026-12-13T03:17:15.011Z"
+  },
+  {
+    "question": "q08",
+    "instance_id": "instance_ansible__ansible-de01db08d00c8d2438e1ba5989c313ba16a145b0-vba6da65a0f3baefda7a058ebbd0a8dcafb8512f5",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "31e82bc79da76f1d539ace898576feaf27ce9d1e",
+    "finished_at": "2026-12-13T08:18:40.240Z"
+  },
+  {
+    "question": "q09",
+    "instance_id": "instance_element-hq__element-web-1077729a19c0ce902e713cf6fab42c91fb7907f1-vnan",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "913cc16fa711d57cc9f3122952e86a07383348ba",
+    "finished_at": "2026-12-13T03:21:31.466Z"
+  },
+  {
+    "question": "q10",
+    "instance_id": "instance_element-hq__element-web-27139ca68eb075a4438c18fca184887002a4ffbc-vnan",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "dbf778f6cb0016508d4bb2b651ec1a5877552ac4",
+    "finished_at": "2026-12-13T03:30:17.148Z"
+  },
+  {
+    "question": "q11",
+    "instance_id": "instance_element-hq__element-web-6205c70462e0ce2e1e77afb3a70b55d0fdfe1b31-vnan",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "1754bc56baeac8f0ab6aa7ed9704c24e9b21c718",
+    "finished_at": "2026-12-13T08:28:39.895Z"
+  },
+  {
+    "question": "q12",
+    "instance_id": "instance_element-hq__element-web-6961c256035bed0b7640a6e5907652c806968478-vnan",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "a637c6c9eef777590d07952e91bc8490492f7c5a",
+    "finished_at": "2026-12-13T08:34:22.219Z"
+  },
+  {
+    "question": "q13",
+    "instance_id": "instance_flipt-io__flipt-0fd09def402258834b9d6c0eaa6d3b4ab93b4446",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "51f780dce4d9acffec2c32a1e13d7d131d8ee44c",
+    "finished_at": "2026-12-13T08:43:56.131Z"
+  },
+  {
+    "question": "q14",
+    "instance_id": "instance_flipt-io__flipt-2ce8a0331e8a8f63f2c1b555db8277ffe5aa2e63",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "115ce501f5583a22a4b6b6b18b8dda6ea52d63c3",
+    "finished_at": "2026-12-13T03:31:33.425Z"
+  },
+  {
+    "question": "q15",
+    "instance_id": "instance_flipt-io__flipt-8bd3604dc54b681f1f0f7dd52cbc70b3024184b6",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "9b1eea55beac40e20e5c914bb0dab92bc61543f7",
+    "finished_at": "2026-12-13T08:51:54.135Z"
+  },
+  {
+    "question": "q16",
+    "instance_id": "instance_flipt-io__flipt-af7a0be46d15f0b63f16a868d13f3b48a838e7ce",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "54c29426da11accb4ddf2b03fdef9e31dffe8df7",
+    "finished_at": "2026-12-13T09:04:11.545Z"
+  },
+  {
+    "question": "q17",
+    "instance_id": "instance_flipt-io__flipt-c6a7b1fd933e763b1675281b30077e161fa115a1",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "0af5b9cd3446eb268a499c5632d41dd0db763c16",
+    "finished_at": "2026-12-14T04:58:39.770Z"
+  },
+  {
+    "question": "q18",
+    "instance_id": "instance_flipt-io__flipt-cd18e54a0371fa222304742c6312e9ac37ea86c1",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "63b9a8248aa27015e52669be9c727d564130c346",
+    "finished_at": "2026-12-14T05:08:57.196Z"
+  },
+  {
+    "question": "q19",
+    "instance_id": "instance_flipt-io__flipt-f36bd61fb1cee4669de1f00e59da462bfeae8765",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "ca0ab1ababf6a342f952bf524e232fbb91562222",
+    "finished_at": "2026-12-13T03:39:42.762Z"
+  },
+  {
+    "question": "q20",
+    "instance_id": "instance_future-architect__vuls-2c84be80b65d022c262956cd26fc79d8bb2f7010",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "f04f93e8e7f213259228020e9f5761806cc6c535",
+    "finished_at": "2026-12-13T09:15:33.677Z"
+  },
+  {
+    "question": "q21",
+    "instance_id": "instance_future-architect__vuls-878c25bf5a9c9fd88ac32eb843f5636834d5712d",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "52090abc3e7f6ea305b4062d2fd30301e51e61f4",
+    "finished_at": "2026-12-13T09:26:34.395Z"
+  },
+  {
+    "question": "q22",
+    "instance_id": "instance_gravitational__teleport-3ff19cf7c41f396ae468797d3aeb61515517edc9-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "fc2d757ce0295ac356b2bbf7b91ad6ac963d00ac",
+    "finished_at": "2026-12-13T09:45:21.590Z"
+  },
+  {
+    "question": "q23",
+    "instance_id": "instance_gravitational__teleport-769b4b5eec7286b7b14e179f2cc52e6b15d2d9f3-v626ec2a48416b10a88641359a169d99e935ff037",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "4552bb96f9e17550eb3682029a038cbf2ca267a3",
+    "finished_at": "2026-12-13T09:56:39.200Z"
+  },
+  {
+    "question": "q24",
+    "instance_id": "instance_gravitational__teleport-af5e2517de7d18406b614e413aca61c319312171-vee9b09fb20c43af7e520f57e9239bbcf46b7113d",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "1a3d683b55ae1522251fc7118b7098672efe4e00",
+    "finished_at": "2026-12-14T05:26:55.388Z"
+  },
+  {
+    "question": "q25",
+    "instance_id": "instance_gravitational__teleport-b5d8169fc0a5e43fee2616c905c6d32164654dc6",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "8b9d90a91560f5f2369e0b43ce12307ee9daa305",
+    "finished_at": "2026-12-14T05:38:01.339Z"
+  },
+  {
+    "question": "q26",
+    "instance_id": "instance_gravitational__teleport-c1b1c6a1541c478d7777a48fca993cc8206c73b9",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "818c81c2bfa85b4e149df0026dfecdfe73c0f443",
+    "finished_at": "2026-12-13T03:40:34.494Z"
+  },
+  {
+    "question": "q27",
+    "instance_id": "instance_internetarchive__openlibrary-00bec1e7c8f3272c469a58e1377df03f955ed478-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "527f50cfc08300ff98cdad4274f94c77ecead76f",
+    "finished_at": "2026-12-13T03:44:15.781Z"
+  },
+  {
+    "question": "q28",
+    "instance_id": "instance_internetarchive__openlibrary-0d13e6b4bf80bced6c0946b969b9a1b6963f6bce-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "f3a2e5791202827febff04f3fe8eff47473e6baa",
+    "finished_at": "2026-12-14T05:51:46.238Z"
+  },
+  {
+    "question": "q29",
+    "instance_id": "instance_internetarchive__openlibrary-111347e9583372e8ef91c82e0612ea437ae3a9c9-v2d9a6c849c60ed19fd0858ce9e40b7cc8e097e59",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "deeecf5259742ab87bdebe978660d05df8cab3c5",
+    "finished_at": "2026-12-14T05:58:03.655Z"
+  },
+  {
+    "question": "q30",
+    "instance_id": "instance_internetarchive__openlibrary-30bc73a1395fba2300087c7f307e54bb5372b60a-v76304ecdb3a5954fcf13feb710e8c40fcf24b73c",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "1de556bd7e0524ca7d53304d3de1f9d043b62b10",
+    "finished_at": "2026-12-14T06:08:46.177Z"
+  },
+  {
+    "question": "q31",
+    "instance_id": "instance_internetarchive__openlibrary-3f7db6bbbcc7c418b3db72d157c6aed1d45b2ccf-v430f20c722405e462d9ef44dee7d34c41e76fe7a",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "e49b9280f66df486c547783c364f9aad83a6e684",
+    "finished_at": "2026-12-13T03:45:08.175Z"
+  },
+  {
+    "question": "q32",
+    "instance_id": "instance_internetarchive__openlibrary-630221ab686c64e75a2ce253c893c033e4814b2e-v93c53c13d5f9b383ebb411ee7750b49dcd1a34c6",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "530b42da5526e4292d1b2f33f894a4f1adb3f49e",
+    "finished_at": "2026-12-14T06:14:47.302Z"
+  },
+  {
+    "question": "q33",
+    "instance_id": "instance_internetarchive__openlibrary-92db3454aeaa02f89b4cdbc3103f7e95c9759f92-v2c55207218fb8a0138425cbf7d9675272e240b90",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "1035fd52524235e8ba6e3831ea935f0053d750c9",
+    "finished_at": "2026-12-14T06:29:24.760Z"
+  },
+  {
+    "question": "q34",
+    "instance_id": "instance_internetarchive__openlibrary-b67138b316b1e9c11df8a4a8391fe5cc8e75ff9f-ve8c8d62a2b60610a3c4631f5f23ed866bada9818",
+    "harness": "pi",
+    "Ya": 0,
+    "reason": "tests_failed",
+    "commit": "e5dadd77e888764f632bfc7aea6ab2b79304dec3",
+    "finished_at": "2026-12-14T06:39:25.003Z"
+  },
+  {
+    "question": "q35",
+    "instance_id": "instance_internetarchive__openlibrary-f8cc11d9c1575fdba5ac66aee0befca970da8d64-v13642507b4fc1f8d234172bf8129942da2c2ca26",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "cb36b9fed08d0b6b90eee1818702e2c0228b9aa4",
+    "finished_at": "2026-12-14T06:53:40.974Z"
+  },
+  {
+    "question": "q36",
+    "instance_id": "instance_navidrome__navidrome-c90468b895f6171e33e937ff20dc915c995274f0",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "9deeafba11b48e21d0a6871d071d90bd710eacab",
+    "finished_at": "2026-12-14T06:56:02.498Z"
+  },
+  {
+    "question": "q37",
+    "instance_id": "instance_protonmail__webclients-01b519cd49e6a24d9a05d2eb97f54e420740072e",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "87c17bab6158e9bac26fa5e60f68b5105e55dab5",
+    "finished_at": "2026-12-14T07:14:51.366Z"
+  },
+  {
+    "question": "q38",
+    "instance_id": "instance_protonmail__webclients-09fcf0dbdb87fa4f4a27700800ee4a3caed8b413",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "d9765e09e8b792d8287a05b2ad01cdb0f25e84d1",
+    "finished_at": "2026-12-14T07:27:53.588Z"
+  },
+  {
+    "question": "q39",
+    "instance_id": "instance_protonmail__webclients-1501eb765873b2884b6f1944fd242ecfc9d6b103",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "cd01e41a6e279cb66094547c1eb369a8e9e93c28",
+    "finished_at": "2026-12-14T07:51:39.217Z"
+  },
+  {
+    "question": "q40",
+    "instance_id": "instance_protonmail__webclients-3f22e2172cbdfd7b9abb2b1d8fd80c16d38b4bbe",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "12096b1c465f3e5fbd5966015c194c71732a426b",
+    "finished_at": "2026-12-14T08:05:56.258Z"
+  },
+  {
+    "question": "q41",
+    "instance_id": "instance_protonmail__webclients-51742625834d3bd0d10fe0c7e76b8739a59c6b9f",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "ac346abc68706d1d3eb2b3b6355fdd1236fd5cc1",
+    "finished_at": "2026-12-13T03:54:12.205Z"
+  },
+  {
+    "question": "q42",
+    "instance_id": "instance_protonmail__webclients-5d2576632037d655c3b6a28e98cd157f7e9a5ce1",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "243eddf2493dd17e2833466851a3d6e29b5dc1e0",
+    "finished_at": "2026-12-14T08:31:29.570Z"
+  },
+  {
+    "question": "q43",
+    "instance_id": "instance_protonmail__webclients-6e1873b06df6529a469599aa1d69d3b18f7d9d37",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "b4f1cbfadc5df0697b8db69c9fe23a65de43d7d9",
+    "finished_at": "2026-12-14T08:52:15.041Z"
+  },
+  {
+    "question": "q44",
+    "instance_id": "instance_protonmail__webclients-708ed4a299711f0fa79a907cc5847cfd39c0fc71",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "afe2f61b7cfa09b44288fe46eb1225d6997a9893",
+    "finished_at": "2026-12-14T09:14:34.945Z"
+  },
+  {
+    "question": "q45",
+    "instance_id": "instance_protonmail__webclients-8142704f447df6e108d53cab25451c8a94976b92",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "5c5941c420c6dddcc573e3644ea1f4b058195e10",
+    "finished_at": "2026-12-14T09:37:03.609Z"
+  },
+  {
+    "question": "q46",
+    "instance_id": "instance_protonmail__webclients-c5a2089ca2bfe9aa1d85a664b8ad87ef843a1c9c",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "634932ebb79029eeeefbf5d2b0b454ca879cc713",
+    "finished_at": "2026-12-14T10:13:47.949Z"
+  },
+  {
+    "question": "q47",
+    "instance_id": "instance_protonmail__webclients-c8117f446c3d1d7e117adc6e0e46b0ece9b0b90e",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "f306887458c93631fd9a8dccc5ffc17cbad1e30d",
+    "finished_at": "2026-12-13T03:59:24.635Z"
+  },
+  {
+    "question": "q48",
+    "instance_id": "instance_qutebrowser__qutebrowser-1a9e74bfaf9a9db2a510dc14572d33ded6040a57-v2ef375ac784985212b1805e1d0431dc8f1b3c171",
+    "harness": "pi",
+    "Ya": 0,
+    "reason": "tests_failed",
+    "commit": "16ec3ca24f14280764f2c24e106f44b5f355900f",
+    "finished_at": "2026-12-14T10:17:03.064Z"
+  },
+  {
+    "question": "q49",
+    "instance_id": "instance_qutebrowser__qutebrowser-233cb1cc48635130e5602549856a6fa4ab4c087f-v35616345bb8052ea303186706cec663146f0f184",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "9a3dbf0ff708cbd12b24834edc257b7647954866",
+    "finished_at": "2026-12-14T11:41:27.487Z"
+  },
+  {
+    "question": "q50",
+    "instance_id": "instance_qutebrowser__qutebrowser-ef5ba1a0360b39f9eff027fbdc57f363597c3c3b-v363c8a7e5ccdf6968fc7ab84a2053ac78036691d",
+    "harness": "pi",
+    "Ya": 1,
+    "reason": "passed",
+    "commit": "14dc8f8919840945219cf5bde10a0cf6540bcbcd",
+    "finished_at": "2026-12-14T11:44:29.438Z"
+  }
+]

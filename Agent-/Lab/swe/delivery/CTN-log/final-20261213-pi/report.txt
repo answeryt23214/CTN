@@ -1,0 +1,1749 @@
+q07 ansible/ansible
+acceptor cf4a46b2e01fbf9e2962b9df72c6535e17943021
+proposer 43abf4d1b7281d62cd394539bfd42cd892e94eea
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 27 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1024 毫秒    提交者 1565 毫秒
+
+归一化
+  system_prompt_added 0.01697381183317168
+  system_prompt_deleted 0
+  context_added 0.9684772065955383
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.6543130990415336
+  time_ms_proposer 1
+
+q09 element-hq/element-web
+acceptor bd620fa20dec80882da64bd591139cb72dc93bcd
+proposer 913cc16fa711d57cc9f3122952e86a07383348ba
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 16 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1017 毫秒    提交者 5 毫秒
+
+归一化
+  system_prompt_added 0.014427040395713108
+  system_prompt_deleted 0
+  context_added 0.9682605111294311
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.004916420845624385
+
+q10 element-hq/element-web
+acceptor 96ec6e346a687d8a40a4a613093cb8bbd5ccb774
+proposer dbf778f6cb0016508d4bb2b651ec1a5877552ac4
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 16 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-13 bash-14 bash-15 bash-16 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9 edit-12 write-11
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1317 毫秒    提交者 1213 毫秒
+
+归一化
+  system_prompt_added 0.017508754377188594
+  system_prompt_deleted 0
+  context_added 0.961480740370185
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.9210326499620349
+
+q14 flipt-io/flipt
+acceptor 977597c87d51527a7c4a5d56ffa8481ae622970e
+proposer 115ce501f5583a22a4b6b6b18b8dda6ea52d63c3
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 13 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1145 毫秒    提交者 2969 毫秒
+
+归一化
+  system_prompt_added 0.023178807947019868
+  system_prompt_deleted 0
+  context_added 0.9443708609271523
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.3856517345907713
+  time_ms_proposer 1
+
+q19 flipt-io/flipt
+acceptor bda8b8995e5f6a18c9422b107dce7cb047901fa2
+proposer ca0ab1ababf6a342f952bf524e232fbb91562222
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 30 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1824 毫秒    提交者 2430 毫秒
+
+归一化
+  system_prompt_added 0.01728395061728395
+  system_prompt_deleted 0
+  context_added 0.9338271604938272
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.7506172839506173
+  time_ms_proposer 1
+
+q26 gravitational/teleport
+acceptor 98ce038cdca3b6b6e4c52fec484702ace4dd7edc
+proposer 818c81c2bfa85b4e149df0026dfecdfe73c0f443
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 17 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1222 毫秒    提交者 1067 毫秒
+
+归一化
+  system_prompt_added 0.017369727047146403
+  system_prompt_deleted 0
+  context_added 0.9493796526054591
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.8731587561374795
+
+q27 internetarchive/openlibrary
+acceptor b6caad92b3b037d9389c4b39a28ea6e9c73a9504
+proposer 527f50cfc08300ff98cdad4274f94c77ecead76f
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 14 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-2 bash-7 bash-8 read-3 read-4 read-5 read-6 write-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1438 毫秒    提交者 3441 毫秒
+
+归一化
+  system_prompt_added 0.0603448275862069
+  system_prompt_deleted 0
+  context_added 0.8155172413793104
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.4179017727404824
+  time_ms_proposer 1
+
+q31 internetarchive/openlibrary
+acceptor e2c8b0a33d75117ca03d3b7ce4520a23ba6c6b84
+proposer e49b9280f66df486c547783c364f9aad83a6e684
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 11 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-2 bash-3 bash-4 bash-5 bash-6 bash-8 bash-9 write-7
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 21842 毫秒    提交者 2138 毫秒
+
+归一化
+  system_prompt_added 0.05902192242833052
+  system_prompt_deleted 0
+  context_added 0.8448566610455311
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.09788480908341728
+
+q41 protonmail/webclients
+acceptor 5bef165c2d57e6a082ad4abdbe1df54e507d143e
+proposer ac346abc68706d1d3eb2b3b6355fdd1236fd5cc1
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 33 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1089 毫秒    提交者 12527 毫秒
+
+归一化
+  system_prompt_added 0.015996343692870202
+  system_prompt_deleted 0
+  context_added 0.95018281535649
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.08693222639099545
+  time_ms_proposer 1
+
+q47 protonmail/webclients
+acceptor 0931ac91785f89147438db953afc7f1fc04a4fc2
+proposer f306887458c93631fd9a8dccc5ffc17cbad1e30d
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 29 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 958 毫秒    提交者 5012 毫秒
+
+归一化
+  system_prompt_added 0.013182674199623353
+  system_prompt_deleted 0
+  context_added 0.9687382297551789
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.1911412609736632
+  time_ms_proposer 1
+q01 NodeBB/NodeBB
+acceptor 2cc7b0f9866b6c40bbf63c8c360c0b3c85f59cbd
+proposer 51c7c20b2323cb44642d56fff68f665c276b9031
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 7 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1110 毫秒    提交者 3615 毫秒
+
+归一化
+  system_prompt_added 0.013801261829652996
+  system_prompt_deleted 0
+  context_added 0.9704258675078864
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.3070539419087137
+  time_ms_proposer 1
+
+q02 NodeBB/NodeBB
+acceptor b2f0f7f046518ea1b1850bbc5dfb06aaa953b59d
+proposer 8794149d422c0f97bd4fa6b0695fe48aaedd1784
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 21 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1930 毫秒    提交者 3637 毫秒
+
+归一化
+  system_prompt_added 0.01832460732984293
+  system_prompt_deleted 0
+  context_added 0.96282722513089
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.5306571350013748
+  time_ms_proposer 1
+
+q03 ansible/ansible
+acceptor e43bef21cffd0f4ed674acb5ce8a7a9e5e956aec
+proposer b9f85310b1318089275d7411b45312626cf82214
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 10 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1161 毫秒    提交者 6525 毫秒
+
+归一化
+  system_prompt_added 0.04847645429362881
+  system_prompt_deleted 0
+  context_added 0.8753462603878116
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.17793103448275863
+  time_ms_proposer 1
+
+q04 ansible/ansible
+acceptor 37033ec1ddd0b64176fe2eb69aabdbc3ffb1ac2e
+proposer 59106809fcc7a8302c2b749a63a8d3d4bc366744
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 22 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-17 bash-18 bash-19 bash-20 bash-22 bash-3 bash-5 bash-6 bash-7 bash-8 bash-9 edit-15 edit-21 read-16 read-2 read-4
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1777 毫秒    提交者 8152 毫秒
+
+归一化
+  system_prompt_added 0.021380574221136223
+  system_prompt_deleted 0
+  context_added 0.918142944410507
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.21798331697742884
+  time_ms_proposer 1
+
+q05 ansible/ansible
+acceptor cf06e20d566af6c3f1365e18c0fc69c9c545ae34
+proposer 3d71d098a3fdcd08a3f0def87a4baf40122df0ac
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 57 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-4 bash-40 bash-41 bash-42 bash-43 bash-44 bash-45 bash-46 bash-47 bash-48 bash-49 bash-5 bash-50 bash-51 bash-52 bash-53 bash-54 bash-55 bash-56 bash-57 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1317 毫秒    提交者 943 毫秒
+
+归一化
+  system_prompt_added 0.009143155694879833
+  system_prompt_deleted 0
+  context_added 0.9824973876698014
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.7160212604403948
+
+q06 ansible/ansible
+acceptor 4991bf2d39732dbb46fc92489124dd1f5f00966f
+proposer 083855d464fdd489349dd322b276d882e1400dbe
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 47 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-4 bash-40 bash-41 bash-42 bash-43 bash-44 bash-45 bash-46 bash-47 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1244 毫秒    提交者 3192 毫秒
+
+归一化
+  system_prompt_added 0.008769731896767727
+  system_prompt_deleted 0
+  context_added 0.9814582811325482
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.38972431077694236
+  time_ms_proposer 1
+
+q08 ansible/ansible
+acceptor e8cfce8f59219c38523cc60cf0c2322525b393d4
+proposer 31e82bc79da76f1d539ace898576feaf27ce9d1e
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 29 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1180 毫秒    提交者 1396 毫秒
+
+归一化
+  system_prompt_added 0.025
+  system_prompt_deleted 0
+  context_added 0.945
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.8452722063037249
+  time_ms_proposer 1
+
+q11 element-hq/element-web
+acceptor 90543fcc515e918e3ec93348f9b6ec39d80f349d
+proposer 1754bc56baeac8f0ab6aa7ed9704c24e9b21c718
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 23 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1003 毫秒    提交者 2658 毫秒
+
+归一化
+  system_prompt_added 0.013861386138613862
+  system_prompt_deleted 0
+  context_added 0.9726732673267326
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.37735139202407825
+  time_ms_proposer 1
+
+q12 element-hq/element-web
+acceptor 8b3b5ab12de253cb9b95059f735115d4de908d0a
+proposer a637c6c9eef777590d07952e91bc8490492f7c5a
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 51 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-4 bash-40 bash-41 bash-42 bash-43 bash-44 bash-45 bash-46 bash-47 bash-48 bash-49 bash-5 bash-50 bash-51 bash-6 bash-7 bash-8 bash-9 edit-30 edit-31 edit-32
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1238 毫秒    提交者 3224 毫秒
+
+归一化
+  system_prompt_added 0.007291666666666667
+  system_prompt_deleted 0
+  context_added 0.9816666666666667
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.38399503722084366
+  time_ms_proposer 1
+
+q13 flipt-io/flipt
+acceptor df19b6b603b807001e952fd6bc3d17d3c5d765cf
+proposer 51f780dce4d9acffec2c32a1e13d7d131d8ee44c
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 19 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1140 毫秒    提交者 1723 毫秒
+
+归一化
+  system_prompt_added 0.012834616795012835
+  system_prompt_deleted 0
+  context_added 0.9677301063439677
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.6616366802089378
+  time_ms_proposer 1
+
+q15 flipt-io/flipt
+acceptor e431a3e4e5d0e9769d59e5a8a425af49ebc6e5ab
+proposer 9b1eea55beac40e20e5c914bb0dab92bc61543f7
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 30 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1426 毫秒    提交者 4912 毫秒
+
+归一化
+  system_prompt_added 0.015822784810126583
+  system_prompt_deleted 0
+  context_added 0.9353526220614828
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.2903094462540717
+  time_ms_proposer 1
+
+q16 flipt-io/flipt
+acceptor e695a9663885a41559171f2b9be9e1505a9f21ee
+proposer 54c29426da11accb4ddf2b03fdef9e31dffe8df7
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 12 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1358 毫秒    提交者 5219 毫秒
+
+归一化
+  system_prompt_added 0.014874628134296642
+  system_prompt_deleted 0
+  context_added 0.9579260518487038
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.2602031040429201
+  time_ms_proposer 1
+
+q20 future-architect/vuls
+acceptor ff437c8aae89629d7ae0d0ed3a906704b5fede95
+proposer f04f93e8e7f213259228020e9f5761806cc6c535
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 23 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1017 毫秒    提交者 3482 毫秒
+
+归一化
+  system_prompt_added 0.017421602787456445
+  system_prompt_deleted 0
+  context_added 0.9616724738675958
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.29207352096496264
+  time_ms_proposer 1
+
+q21 future-architect/vuls
+acceptor 002e7359400ec945083b20bb4fb2a13277a811ae
+proposer 52090abc3e7f6ea305b4062d2fd30301e51e61f4
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 21 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1179 毫秒    提交者 8 毫秒
+
+归一化
+  system_prompt_added 0.02147239263803681
+  system_prompt_deleted 0
+  context_added 0.9521472392638037
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.006785411365564037
+
+q22 gravitational/teleport
+acceptor 1c01a4d385c7661d17f143444f492aadbaa71733
+proposer fc2d757ce0295ac356b2bbf7b91ad6ac963d00ac
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 18 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-2 bash-6 bash-7 bash-8 bash-9 edit-10 edit-11 edit-12 read-3 read-4 read-5
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1293 毫秒    提交者 691 毫秒
+
+归一化
+  system_prompt_added 0.02107164358819988
+  system_prompt_deleted 0
+  context_added 0.9446116797110174
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.534416086620263
+
+q23 gravitational/teleport
+acceptor cb7c70e5f89eb14d6d00c326459430dba21a8539
+proposer 4552bb96f9e17550eb3682029a038cbf2ca267a3
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 47 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-38 bash-39 bash-4 bash-42 bash-43 bash-44 bash-45 bash-46 bash-47 bash-5 bash-6 bash-7 bash-8 bash-9 edit-32 edit-33 edit-34 edit-35 edit-36 edit-37 edit-40 edit-41
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1242 毫秒    提交者 4255 毫秒
+
+归一化
+  system_prompt_added 0.008470474346563407
+  system_prompt_deleted 0
+  context_added 0.9828170377541142
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.2918918918918919
+  time_ms_proposer 1
+
+q17 flipt-io/flipt
+acceptor ca523ab456cadeff99b78c21d21126859691345e
+proposer 0af5b9cd3446eb268a499c5632d41dd0db763c16
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 33 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-4 read-11 read-12 read-5 read-6 read-7 read-8 read-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1254 毫秒    提交者 没有
+
+归一化
+  system_prompt_added 0.00863344844597928
+  system_prompt_deleted 0
+  context_added 0.9760730143068574
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor
+  time_ms_proposer
+
+q18 flipt-io/flipt
+acceptor 2c03eb974b7c9db33dfcf9bcb85d2947ef76e8bc
+proposer 63b9a8248aa27015e52669be9c727d564130c346
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 52 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-4 bash-40 bash-41 bash-42 bash-43 bash-44 bash-45 bash-46 bash-47 bash-48 bash-49 bash-5 bash-50 bash-51 bash-52 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1248 毫秒    提交者 7632 毫秒
+
+归一化
+  system_prompt_added 0.005025125628140704
+  system_prompt_deleted 0
+  context_added 0.9853553481694185
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.16352201257861634
+  time_ms_proposer 1
+
+q24 gravitational/teleport
+acceptor ac467570ef4bd8b33e4ee8137cc65b9152230ed1
+proposer 1a3d683b55ae1522251fc7118b7098672efe4e00
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 67 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-4 bash-40 bash-41 bash-42 bash-43 bash-44 bash-45 bash-46 bash-47 bash-48 bash-49 bash-5 bash-50 bash-51 bash-52 bash-53 bash-54 bash-55 bash-56 bash-57 bash-58 bash-59 bash-6 bash-60 bash-61 bash-62 bash-63 bash-64 bash-65 bash-66 bash-67 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1193 毫秒    提交者 16365 毫秒
+
+归一化
+  system_prompt_added 0.005439005439005439
+  system_prompt_deleted 0
+  context_added 0.9883449883449883
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.07289948059883898
+  time_ms_proposer 1
+
+q25 gravitational/teleport
+acceptor 23ed565c6d181dd426674095053bf154808b0c40
+proposer 8b9d90a91560f5f2369e0b43ce12307ee9daa305
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 40 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-4 bash-40 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1325 毫秒    提交者 没有
+
+归一化
+  system_prompt_added 0.01154353562005277
+  system_prompt_deleted 0
+  context_added 0.9772427440633246
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor
+  time_ms_proposer
+
+q28 internetarchive/openlibrary
+acceptor 2b00ecc797d852f5d0697e42f01e9a0c09e16e0b
+proposer f3a2e5791202827febff04f3fe8eff47473e6baa
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 17 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1450 毫秒    提交者 9248 毫秒
+
+归一化
+  system_prompt_added 0.030381944444444444
+  system_prompt_deleted 0
+  context_added 0.9201388888888888
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.15679065743944637
+  time_ms_proposer 1
+
+q29 internetarchive/openlibrary
+acceptor 179745d110fa8559246b3997252dc72b75fd1b80
+proposer deeecf5259742ab87bdebe978660d05df8cab3c5
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 26 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-6 bash-7 bash-8 bash-9 read-3 read-4 read-5
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1202 毫秒    提交者 1622 毫秒
+
+归一化
+  system_prompt_added 0.012858192505510653
+  system_prompt_deleted 0
+  context_added 0.9691403379867745
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.7410604192355117
+  time_ms_proposer 1
+
+q30 internetarchive/openlibrary
+acceptor a7b1354a921b085b281ab17e931d4a7eccf1bc17
+proposer 1de556bd7e0524ca7d53304d3de1f9d043b62b10
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 19 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1419 毫秒    提交者 1015 毫秒
+
+归一化
+  system_prompt_added 0.01932633903920486
+  system_prompt_deleted 0
+  context_added 0.9447818884594147
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.715292459478506
+
+q32 internetarchive/openlibrary
+acceptor b2dfc807f13b8b08233fad92a42d7dacd749ff96
+proposer 530b42da5526e4292d1b2f33f894a4f1adb3f49e
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 51 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-4 bash-40 bash-41 bash-42 bash-43 bash-44 bash-45 bash-46 bash-47 bash-48 bash-49 bash-5 bash-50 bash-51 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1322 毫秒    提交者 1487 毫秒
+
+归一化
+  system_prompt_added 0.006651463321930825
+  system_prompt_deleted 0
+  context_added 0.9418472063854048
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.8890383322125084
+  time_ms_proposer 1
+
+q33 internetarchive/openlibrary
+acceptor e86f25178dec8784e2c5824cd6c46c1bf89380dd
+proposer 1035fd52524235e8ba6e3831ea935f0053d750c9
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 17 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1453 毫秒    提交者 6 毫秒
+
+归一化
+  system_prompt_added 0.017114914425427872
+  system_prompt_deleted 0
+  context_added 0.9662591687041565
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.0041293874741913286
+
+q34 internetarchive/openlibrary
+acceptor c5da571e4a6f9223401b9b722b3dc76523cfbab2
+proposer e5dadd77e888764f632bfc7aea6ab2b79304dec3
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 72 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-4 bash-40 bash-41 bash-42 bash-43 bash-44 bash-45 bash-46 bash-47 bash-48 bash-49 bash-5 bash-50 bash-51 bash-52 bash-53 bash-54 bash-55 bash-56 bash-57 bash-58 bash-59 bash-6 bash-60 bash-61 bash-62 bash-63 bash-64 bash-65 bash-66 bash-67 bash-68 bash-69 bash-7 bash-70 bash-71 bash-72 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1163 毫秒    提交者 1880 毫秒
+
+归一化
+  system_prompt_added 0.006103941402162539
+  system_prompt_deleted 0
+  context_added 0.9693058946634112
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.6186170212765958
+  time_ms_proposer 1
+
+q35 internetarchive/openlibrary
+acceptor dba4daff1133a1d88f9c196838b2e1dd5376ff03
+proposer cb36b9fed08d0b6b90eee1818702e2c0228b9aa4
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 11 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-9 write-8
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1945 毫秒    提交者 1656 毫秒
+
+归一化
+  system_prompt_added 0.046052631578947366
+  system_prompt_deleted 0
+  context_added 0.9039473684210526
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.851413881748072
+
+q36 navidrome/navidrome
+acceptor 60f61f1f82db9a28a3e82d0dc7c9b10eee826e38
+proposer 9deeafba11b48e21d0a6871d071d90bd710eacab
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 9 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-4 bash-8 bash-9 edit-6 edit-7 read-2 read-3 read-5
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1449 毫秒    提交者 657 毫秒
+
+归一化
+  system_prompt_added 0.05303030303030303
+  system_prompt_deleted 0
+  context_added 0.9106060606060606
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.453416149068323
+
+q37 protonmail/webclients
+acceptor 6e6875c21d97336ad75a15100b9b8282cc06be19
+proposer 87c17bab6158e9bac26fa5e60f68b5105e55dab5
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 25 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1902 毫秒    提交者 18 毫秒
+
+归一化
+  system_prompt_added 0.024700070571630206
+  system_prompt_deleted 0
+  context_added 0.9470712773465068
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.00946372239747634
+
+q38 protonmail/webclients
+acceptor 0534a65650fe7a0468216fe925eee8a348751280
+proposer d9765e09e8b792d8287a05b2ad01cdb0f25e84d1
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 15 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1405 毫秒    提交者 2672 毫秒
+
+归一化
+  system_prompt_added 0.022551546391752577
+  system_prompt_deleted 0
+  context_added 0.9523195876288659
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.5258233532934131
+  time_ms_proposer 1
+
+q39 protonmail/webclients
+acceptor d1eea413a9328d5d133a1382a9a396298ec6556d
+proposer cd01e41a6e279cb66094547c1eb369a8e9e93c28
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 40 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-4 bash-40 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1433 毫秒    提交者 3585 毫秒
+
+归一化
+  system_prompt_added 0.014233428222854819
+  system_prompt_deleted 0
+  context_added 0.9735664904432696
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.399721059972106
+  time_ms_proposer 1
+
+q40 protonmail/webclients
+acceptor d42db549047e18bb38ff1fcb860a754176944a02
+proposer 12096b1c465f3e5fbd5966015c194c71732a426b
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 29 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-16 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-27 bash-28 bash-29 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 edit-11 edit-12 edit-13 edit-14 edit-15 edit-25 edit-26 write-10 write-17 write-18 write-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 9093 毫秒    提交者 6654 毫秒
+
+归一化
+  system_prompt_added 0.020491803278688523
+  system_prompt_deleted 0
+  context_added 0.9473067915690867
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.7317716925107225
+
+q42 protonmail/webclients
+acceptor a82189258d8786f0e9424bec0ba666a21f250270
+proposer 243eddf2493dd17e2833466851a3d6e29b5dc1e0
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 15 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1255 毫秒    提交者 4387 毫秒
+
+归一化
+  system_prompt_added 0.01771255060728745
+  system_prompt_deleted 0
+  context_added 0.9620445344129555
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.2860724868930932
+  time_ms_proposer 1
+
+q43 protonmail/webclients
+acceptor dc1ede9ea7f664c117e88a24dadc2c0ff803fe1b
+proposer b4f1cbfadc5df0697b8db69c9fe23a65de43d7d9
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 85 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-30 bash-31 bash-32 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-40 bash-41 bash-42 bash-43 bash-44 bash-45 bash-46 bash-47 bash-48 bash-56 bash-57 bash-58 bash-59 bash-60 bash-61 bash-62 bash-63 bash-64 bash-65 bash-66 bash-67 bash-68 bash-69 bash-7 bash-70 bash-71 bash-72 bash-73 bash-74 bash-75 bash-76 bash-77 bash-78 bash-79 bash-8 bash-80 bash-81 bash-82 bash-83 bash-84 bash-85 bash-9 read-12 read-3 read-4 read-5 read-6 write-49 write-50 write-51 write-52 write-53 write-54 write-55
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 2169 毫秒    提交者 13299 毫秒
+
+归一化
+  system_prompt_added 0.004543684278852395
+  system_prompt_deleted 0
+  context_added 0.9794885109697521
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.16309496954658245
+  time_ms_proposer 1
+
+q44 protonmail/webclients
+acceptor 6e8f4f42a06ecbe8634b3bf6154f90c492d4a38d
+proposer afe2f61b7cfa09b44288fe46eb1225d6997a9893
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 21 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1107 毫秒    提交者 783 毫秒
+
+归一化
+  system_prompt_added 0.02686108979278588
+  system_prompt_deleted 0
+  context_added 0.9332310053722179
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.7073170731707317
+
+q45 protonmail/webclients
+acceptor a32a4ef3cbd47650218ddf9a879b49a4132e4831
+proposer 5c5941c420c6dddcc573e3644ea1f4b058195e10
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 41 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-4 bash-40 bash-41 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1234 毫秒    提交者 960 毫秒
+
+归一化
+  system_prompt_added 0.00528062764031382
+  system_prompt_deleted 0
+  context_added 0.9871756185878093
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.7779578606158833
+
+q46 protonmail/webclients
+acceptor 31865e65eca86dff706a6d4c4435e7102e96fab0
+proposer 634932ebb79029eeeefbf5d2b0b454ca879cc713
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 53 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-23 bash-24 bash-25 bash-26 bash-27 bash-28 bash-29 bash-3 bash-30 bash-31 bash-32 bash-33 bash-34 bash-35 bash-36 bash-37 bash-38 bash-39 bash-4 bash-40 bash-41 bash-42 bash-43 bash-44 bash-45 bash-46 bash-47 bash-48 bash-49 bash-5 bash-50 bash-51 bash-52 bash-53 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1168 毫秒    提交者 2781 毫秒
+
+归一化
+  system_prompt_added 0.009485094850948509
+  system_prompt_deleted 0
+  context_added 0.9831978319783198
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.4199928083423229
+  time_ms_proposer 1
+
+q48 qutebrowser/qutebrowser
+acceptor 77b80b41738aa4ce26ce87b34a985b8d7b687777
+proposer 16ec3ca24f14280764f2c24e106f44b5f355900f
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 21 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-3 bash-6 bash-7 bash-8 bash-9 edit-12 read-4 read-5
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 9787 毫秒    提交者 815 毫秒
+
+归一化
+  system_prompt_added 0.023427041499330656
+  system_prompt_deleted 0
+  context_added 0.9484605087014726
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 1
+  time_ms_proposer 0.08327373045877184
+
+q49 qutebrowser/qutebrowser
+acceptor df85c7dfcd448ab123452d9031fea0d39db0620b
+proposer 9a3dbf0ff708cbd12b24834edc257b7647954866
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 9 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-2 bash-3 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 1411 毫秒    提交者 2077 毫秒
+
+归一化
+  system_prompt_added 0.02899751449875725
+  system_prompt_deleted 0
+  context_added 0.9453189726594863
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.6793452094366875
+  time_ms_proposer 1
+
+q50 qutebrowser/qutebrowser
+acceptor 51e55e0b95e3ad5bff4b57c122c6ec29854b61d0
+proposer 14dc8f8919840945219cf5bde10a0cf6540bcbcd
+
+改变
+  系统提示词    增加 35 行    删除 0 行
+  用户输入      增加 0 行    删除 0 行
+  上下文        增加 22 条   删除 0 条   正文不同 0 条
+  新增          bash-1 bash-10 bash-11 bash-12 bash-13 bash-14 bash-15 bash-16 bash-17 bash-18 bash-19 bash-2 bash-20 bash-21 bash-22 bash-4 bash-5 bash-6 bash-7 bash-8 bash-9 read-3
+  删除
+  正文不同
+  提示词顺序    变了
+  上下文顺序    变了
+  模型输出      变了
+  来源变了正文没变  0 条
+  重复          接受者 0    提交者 0
+  耗时          接受者 7362 毫秒    提交者 11494 毫秒
+
+归一化
+  system_prompt_added 0.014210312626877792
+  system_prompt_deleted 0
+  context_added 0.9650832318311002
+  context_removed 0
+  context_text_changed 0
+  prompt_order_changed 1
+  context_order_changed 1
+  context_duplicate_extra_acceptor 0
+  context_duplicate_extra_proposer 0
+  user_input_added 0
+  user_input_deleted 0
+  model_out_changed 1
+  source_changed_same_text 0
+  time_ms_acceptor 0.6405080911780059
+  time_ms_proposer 1
+

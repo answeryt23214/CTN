@@ -6,6 +6,8 @@
     ".": "./index.ts"
   },
   "scripts": {
+    "test:harness": "node --test ../Lab/intervention/test/harness.test.mjs ../Lab/intervention/test/perturb.test.mjs ../Lab/intervention/test/native.test.mjs",
+    "test": "node --test test/trace.test.mjs test/audit.test.mjs test/regression.test.mjs test/statistics.test.mjs",
     "typecheck": "tsc --noEmit",
     "ctn": "tsx ctn.ts",
     "init": "tsx ctn.ts init",
@@ -21,9 +23,5 @@
     "@types/node": "^24.10.1",
     "tsx": "^4.20.6",
     "typescript": "^5.9.3"
-  },
-  "dependencies": {
-    "@anthropic-ai/sdk": "^1.18.0",
-    "openai": "^7.71.0"
   }
 }

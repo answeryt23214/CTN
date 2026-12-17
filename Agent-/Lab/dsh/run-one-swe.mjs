@@ -1,5 +1,5 @@
 /**
- * SWE 线的提交者适配器。由 ctn pair 拉起，不导入 CTN。
+ * SWE 线的提交者适配器。由 ctn record 拉起，不导入 CTN。
  *
  * CTN 给的环境变量：CTN_MODE=proposer、CTN_TASK=题面。
  * 整轮入口另外给：SWE_WORKSPACE（干净的 base 仓库目录）、SWE_BASE_SHA（base 提交）、
@@ -18,6 +18,10 @@ import { estimateContent } from "@deepseek-ai/dsh-token-meter/estimate";
 import { gitDiff } from "../swe/swe-common.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
+if (process.env.CTN_NATIVE === "1") {
+  process.stderr.write("DSH 逐轮采集使用 intervention/runner/dsh.mjs。\n");
+  process.exit(0);
+}
 const mode = process.env.CTN_MODE;
 const task = process.env.CTN_TASK;
 const workspace = process.env.SWE_WORKSPACE;

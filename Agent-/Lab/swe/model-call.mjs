@@ -1,15 +1,10 @@
-/**
- * 从 dsh 的 baseline-headless.yml 里读模型参数，CTN 的 acceptor 那一遍照它调用。
- * 与 Lab/dsh/run-deepsearch.mjs 的同名函数保持一致。
- */
+// 从 dsh 配置读取两种 Harness 共用的模型名和推理强度。
 import { readFileSync } from "node:fs";
 
-const officialOrigin = "https://api.deepseek.com";
-const defaultMessagesRoot = "https://api.deepseek.com/anthropic";
 const defaultMaxTokens = 256000;
 const efforts = ["off", "low", "high", "max"];
 
-export async function resolveModelCall(profilePath) {
+export function resolveModelCall(profilePath) {
   const profileText = readFileSync(profilePath, "utf8");
   const selection = pluginConfig(profileText, "agent-default-model");
   const provider = selection.provider;
@@ -22,26 +17,9 @@ export async function resolveModelCall(profilePath) {
   }
   const llm = pluginConfig(profileText, "llm-deepseek");
   const apiKeyEnv = llm.apiKeyEnv && llm.apiKeyEnv.length > 0 ? llm.apiKeyEnv : "DEEPSEEK_API_KEY";
-  const baseUrl = messagesRoot(llm.baseURL);
   const reasoningEffort = effortOf(llm.thinking, llm.reasoningEffort);
-  const configured = positiveInt(llm.maxTokens, "maxTokens") ?? defaultMaxTokens;
-  const maxTokens = await listedMaxTokens(baseUrl, model, configured, process.env[apiKeyEnv]);
-  return { interfaceName: "anthropic", model, baseUrl, maxTokens, reasoningEffort, apiKeyEnv };
-}
-
-function messagesRoot(configured) {
-  const raw = configured && configured.length > 0 ? configured : process.env.DEEPSEEK_BASE_URL;
-  const baseUrl = raw && raw.length > 0 ? raw : defaultMessagesRoot;
-  let parsed;
-  try {
-    parsed = new URL(baseUrl);
-  } catch {
-    throw new Error(`base_url 无法解析: ${baseUrl}`);
-  }
-  if (!["http:", "https:"].includes(parsed.protocol) || parsed.username || parsed.password || parsed.search || parsed.hash) {
-    throw new Error("base_url 必须是不带凭据、查询或片段的 HTTP(S) 根地址");
-  }
-  return baseUrl.replace(/\/+$/u, "");
+  const maxTokens = positiveInt(llm.maxTokens, "maxTokens") ?? defaultMaxTokens;
+  return { model, maxTokens, reasoningEffort, apiKeyEnv };
 }
 
 function effortOf(thinking, reasoningEffort) {
@@ -69,31 +47,6 @@ function positiveInt(value, name) {
     throw new Error(`${name} 必须是正整数`);
   }
   return parsed;
-}
-
-async function listedMaxTokens(baseUrl, model, cap, apiKey) {
-  if (new URL(baseUrl).origin !== officialOrigin || apiKey === undefined || apiKey.length === 0) {
-    return cap;
-  }
-  try {
-    const response = await fetch(`${officialOrigin}/models`, {
-      headers: { "x-api-key": apiKey },
-      redirect: "error",
-    });
-    if (!response.ok) {
-      return cap;
-    }
-    const body = await response.json();
-    const rows = Array.isArray(body?.data) ? body.data : [];
-    const row = rows.find((item) => item !== null && typeof item === "object" && item.id === model);
-    const listed = row?.max_output_tokens;
-    if (typeof listed === "number" && Number.isSafeInteger(listed) && listed > 0) {
-      return Math.min(cap, listed);
-    }
-    return cap;
-  } catch {
-    return cap;
-  }
 }
 
 function pluginConfig(text, id) {

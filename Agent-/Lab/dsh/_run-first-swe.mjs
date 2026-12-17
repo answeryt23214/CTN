@@ -22,13 +22,14 @@ import {
   taskText,
   tokenTotal,
 } from "./swe-common.mjs";
+import { firstSweDir } from "../../CTN/file_system/location.ts";
 
 const started = Date.now();
 const env = loadDotEnv();
 const patches = patchesFromArgv(process.argv.slice(2)).map((file) => resolve(file));
 const item = readInstance(env.CALC_TASK_ID || "");
 const prompt = env.CALC_PROMPT || taskText(item);
-const work = env.CALC_PROMPT ? process.cwd() : join(labRoot, "swe-work", item.instance_id);
+const work = env.CALC_PROMPT ? process.cwd() : firstSweDir(item.instance_id, String(started));
 
 mkdirSync(work, { recursive: true });
 writeFileSync(join(work, "instance.json"), JSON.stringify({

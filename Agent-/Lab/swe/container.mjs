@@ -65,7 +65,7 @@ export function ensureLock() {
 }
 
 /** 起 agent 容器：只有内部网络，模型域名钉到转发器，运行时卷挂到 /opt/agent。 */
-export function startAgentContainer(image, name) {
+export function startAgentContainer(image, name, scene) {
   const forwarderIp = ensureLock();
   // 镜像可能是 glibc（Debian）或 musl（Alpine），node 与原生依赖须匹配，按 libc 选运行时卷。
   const libc = detectLibc(image);
@@ -89,7 +89,12 @@ export function startAgentContainer(image, name) {
   // 否则它们会被 `git add -A` 收进 patch，在判分镜像里因“已存在”导致 git apply 失败。
   const untracked = must(["exec", name, "git", "-C", repoDir, "ls-files", "--others", "--exclude-standard"], "取镜像自带未跟踪文件")
     .split(/\r?\n/).map((line) => line.trim()).filter((line) => line !== "");
-  return { name, repoDir, baseSha, untracked, forwarderIp, libc, volume };
+  const started = { name, repoDir, baseSha, untracked, forwarderIp, libc, volume, image };
+  if (scene && (scene.image !== image || scene.baseSha !== baseSha)) {
+    stopContainer(name);
+    throw new Error(`四组初始现场不一致：${name} 的 ${baseSha} 不是 ${scene.baseSha}`);
+  }
+  return started;
 }
 
 /** 每次起容器把宿主最新适配器与共用模块抄进运行时卷，避免卷里残留旧适配器被用到。 */
@@ -98,6 +103,8 @@ function syncAdapters(name) {
   const lab = dirname(here);
   const files = [
     [join(lab, "dsh", "run-one-swe.mjs"), "/opt/agent/dsh/run-one-swe.mjs"],
+    [join(lab, "intervention", "runner", "dsh.mjs"), "/opt/agent/dsh/ctn-session.mjs"],
+    [join(lab, "intervention", "runner", "pi.mjs"), "/opt/agent/pi/ctn-session.mjs"],
     [join(lab, "dsh", "baseline-headless.yml"), "/opt/agent/dsh/baseline-headless.yml"],
     [join(lab, "dsh", "swe-headless.patch.yml"), "/opt/agent/dsh/swe-headless.patch.yml"],
     [join(lab, "pi", "run-one-swe.mjs"), "/opt/agent/pi/run-one-swe.mjs"],

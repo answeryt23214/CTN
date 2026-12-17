@@ -96,14 +96,14 @@ function lineCount(text: string): number {
   return parts.length;
 }
 
-function contextFileLines(commit: string, id: string): number {
-  return lineCount(show(commit, `context/${id}.txt`) ?? "");
+function contextFileLines(commit: string, id: string, read=show): number {
+  return lineCount(read(commit, `context/${id}.txt`) ?? "");
 }
 
-function sumContextLines(commit: string, ids: string[]): number {
+function sumContextLines(commit: string, ids: string[], read=show): number {
   let total = 0;
   for (const id of ids) {
-    total += contextFileLines(commit, id);
+    total += contextFileLines(commit, id, read);
   }
   return total;
 }
@@ -148,8 +148,8 @@ function blob(commit: string, path: string): string | null {
   return result.stdout.trim();
 }
 
-function orderIds(commit: string, path: string): string[] {
-  const text = show(commit, path) ?? "";
+function orderIds(commit: string, path: string, read=show): string[] {
+  const text = read(commit, path) ?? "";
   return text.split("\n").map((item) => item.trim()).filter((item) => item.length > 0);
 }
 
@@ -190,8 +190,8 @@ export function contextAddedIds(commit: string): string[] {
   return ids;
 }
 
-function readMeta(commit: string): Meta {
-  const text = show(commit, "meta.json");
+function readMeta(commit: string, read=show): Meta {
+  const text = read(commit, "meta.json");
   if (text === null || text.trim().length === 0) {
     return { timeMs: null, sources: {} };
   }
@@ -219,6 +219,14 @@ function readMeta(commit: string): Meta {
 export function measure(acceptor: string, snapshot: string): Measurement {
   requireCommit(acceptor);
   requireCommit(snapshot);
+  return measureFrom(acceptor, snapshot, {show, blob, numstat, contextIds});
+}
+
+// Batch and individual Git reads use exactly the same measurement rules.
+export function measureFrom(acceptor:string, snapshot:string, reader: {
+  show:typeof show; blob:typeof blob; numstat:typeof numstat; contextIds:typeof contextIds;
+}): Measurement {
+  const {show, blob, numstat, contextIds}=reader;
 
   const prompt = numstat(acceptor, snapshot, "system_prompt.txt");
   const userInput = numstat(acceptor, snapshot, "user_input.txt");
@@ -238,8 +246,8 @@ export function measure(acceptor: string, snapshot: string): Measurement {
   let sourceSameText = 0;
   let contextTextChangedLines = 0;
   let sourceChangedSameTextLines = 0;
-  const acceptorMeta = readMeta(acceptor);
-  const proposerMeta = readMeta(snapshot);
+  const acceptorMeta = readMeta(acceptor, show);
+  const proposerMeta = readMeta(snapshot, show);
   for (const id of both) {
     const acceptorBlob = blob(acceptor, `context/${id}.txt`);
     const proposerBlob = blob(snapshot, `context/${id}.txt`);
@@ -253,14 +261,14 @@ export function measure(acceptor: string, snapshot: string): Measurement {
     const proposerSource = proposerMeta.sources[id] ?? "";
     if (sameText && acceptorSource !== proposerSource) {
       sourceSameText += 1;
-      sourceChangedSameTextLines += contextFileLines(acceptor, id);
+      sourceChangedSameTextLines += contextFileLines(acceptor, id, show);
     }
   }
 
-  const promptOrderAcceptor = orderIds(acceptor, "prompt_order.txt");
-  const promptOrderProposer = orderIds(snapshot, "prompt_order.txt");
-  const contextOrderAcceptor = orderIds(acceptor, "context_order.txt");
-  const contextOrderProposer = orderIds(snapshot, "context_order.txt");
+  const promptOrderAcceptor = orderIds(acceptor, "prompt_order.txt", show);
+  const promptOrderProposer = orderIds(snapshot, "prompt_order.txt", show);
+  const contextOrderAcceptor = orderIds(acceptor, "context_order.txt", show);
+  const contextOrderProposer = orderIds(snapshot, "context_order.txt", show);
   const modelOutAcceptor = blob(acceptor, "model-out.txt");
   const modelOutProposer = blob(snapshot, "model-out.txt");
 
@@ -289,10 +297,10 @@ export function measure(acceptor: string, snapshot: string): Measurement {
       userInputLinesProposer: userLinesProposer,
       contextFilesAcceptor: acceptorIds.length,
       contextFilesProposer: proposerIds.length,
-      contextLinesAcceptor: sumContextLines(acceptor, acceptorIds),
-      contextLinesProposer: sumContextLines(snapshot, proposerIds),
-      contextAddedLines: sumContextLines(snapshot, addedIds),
-      contextRemovedLines: sumContextLines(acceptor, removedIds),
+      contextLinesAcceptor: sumContextLines(acceptor, acceptorIds, show),
+      contextLinesProposer: sumContextLines(snapshot, proposerIds, show),
+      contextAddedLines: sumContextLines(snapshot, addedIds, show),
+      contextRemovedLines: sumContextLines(acceptor, removedIds, show),
       contextTextChangedLines,
       sourceChangedSameTextLines,
       contextOnBoth: both.length,
@@ -308,7 +316,7 @@ export function measure(acceptor: string, snapshot: string): Measurement {
 export function main(): void {
   const [acceptor, snapshot] = process.argv.slice(2);
   if (acceptor === undefined || snapshot === undefined) {
-    console.error("用法: npm run values -- <acceptor提交> <提交者节点所在快照>");
+    console.error("用法: npm run values -- <起始提交> <对比提交>");
     process.exit(1);
   }
   console.log(JSON.stringify(measure(acceptor, snapshot).raw, null, 2));

@@ -1,4 +1,4 @@
-// 成对运行时，把脚本交上来的一行记进当前工作区。不提交。
+// 记录 Agent 时，把脚本交上来的一行记进当前工作区。不提交。
 import { prepare, type PrepareInput } from "../node/prepare.ts";
 
 export type ContextReport = {

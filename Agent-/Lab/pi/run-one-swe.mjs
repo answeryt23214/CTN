@@ -1,5 +1,5 @@
 /**
- * SWE 线的 pi 适配器。由 ctn pair 拉起，不导入 CTN。
+ * SWE 线的 pi 适配器。由 ctn record 拉起，不导入 CTN。
  *
  * 环境变量和输出行与 Lab/dsh/run-one-swe.mjs 相同。
  * pi 以 --mode json 按行输出事件，这里翻译成 CTN 认的行。
@@ -13,6 +13,10 @@ import { fileURLToPath } from "node:url";
 import { gitDiff, loadEnv } from "../swe/swe-common.mjs";
 
 const here = dirname(fileURLToPath(import.meta.url));
+if (process.env.CTN_NATIVE === "1") {
+  process.stderr.write("Pi 逐轮采集使用 intervention/runner/pi.mjs。\n");
+  process.exit(0);
+}
 const mode = process.env.CTN_MODE;
 const task = process.env.CTN_TASK;
 const workspace = process.env.SWE_WORKSPACE;

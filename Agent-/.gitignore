@@ -3,8 +3,13 @@ node_modules/
 __pycache__/
 *.pyc
 *.log
-CTN/store/
-CTN/log/*.jsonl
-CTN/log/*/
-CTN/runs/
-Lab/dsh/deepsearch-work/
+# Keep live datasets, credentials, Git worktrees and local archives out of the code repository.
+CTN/data/runs/
+CTN/data/archive/*
+!CTN/data/archive/log/
+!CTN/data/archive/deepsearch/
+CTN/data/archive/deepsearch/*
+!CTN/data/archive/deepsearch/legacy/
+!CTN/data/archive/swe/
+CTN/data/archive/swe/*
+!CTN/data/archive/swe/delivery/

@@ -1,12 +1,13 @@
 /**
  * 跑提交者这一边。启动 DeepSeek Harness，把看到的上下文、顺序和模型产出打成一行 JSON。
- * 纯模型调用由 CTN 负责。题目由 CTN 自己记。不导入 CTN。由 ctn pair 拉起。
+ * 由 ctn record 启动并记录题目。
  */
 import { spawn } from "node:child_process";
 import { createInterface } from "node:readline";
-import { mkdirSync, readdirSync, readFileSync } from "node:fs";
-import { dirname, join } from "node:path";
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
+import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { ctnRoot, internalDir, questionDir } from "../../CTN/file_system/location.ts";
 import { zstdDecompressSync } from "node:zlib";
 import { estimateContent } from "@deepseek-ai/dsh-token-meter/estimate";
 
@@ -16,31 +17,51 @@ const task = process.env.CTN_TASK;
 
 loadEnv(join(here, "..", "..", ".env"));
 
-if (mode === "acceptor") {
-  process.stderr.write("纯调用由 CTN 负责\n");
-  process.exit(1);
-}
-if (mode !== "proposer") {
-  process.stderr.write("需要环境变量 CTN_MODE=proposer\n");
-  process.exit(1);
-}
-if (task === undefined || task.length === 0) {
-  process.stderr.write("需要环境变量 CTN_TASK\n");
-  process.exit(1);
-}
+const isMain = process.argv[1] !== undefined && fileURLToPath(import.meta.url) === resolve(process.argv[1]);
+if (isMain) await main();
 
-const outcome = await runQuestion(task, mode);
-if (outcome.error.length > 0) {
-  emit({ type: "error", message: outcome.error });
+async function main() {
+  if (process.env.CTN_CHILD === "dsh") {
+    process.stderr.write("DSH 原生事件由 intervention/runner/dsh.mjs 采集。\n");
+    process.exit(0);
+  }
+  if (mode !== "proposer") {
+    process.stderr.write("需要环境变量 CTN_MODE=proposer\n");
+    process.exit(1);
+  }
+  if (task === undefined || task.length === 0) {
+    process.stderr.write("需要环境变量 CTN_TASK\n");
+    process.exit(1);
+  }
+  if (!process.env.CTN_ROOT) {
+    process.stderr.write("需要环境变量 CTN_ROOT\n");
+    process.exit(1);
+  }
+  const root = ctnRoot();
+  const home = internalDir(root, "home");
+  const profile = join(home, "profiles", "headless");
+  mkdirSync(profile, { recursive: true });
+  for (const name of ["cordis.yml", "cordis.patch.yml", "package.json", "pnpm-workspace.yaml"]) {
+    const target = join(profile, name);
+    if (!existsSync(target)) copyFileSync(join(here, "profiles", "headless", name), target);
+  }
+  const outcome = await runQuestion(task, mode, home);
+  if (outcome.error.length > 0) {
+    emit({ type: "error", message: outcome.error });
+  }
+  emit({ type: "answer", text: outcome.answer });
+  const question = Number(process.env.CTN_QUESTION);
+  if (outcome.log.length > 0 && Number.isSafeInteger(question) && question >= 1) {
+    writeFileSync(join(questionDir(root, question), "log.jsonl"), outcome.log);
+  }
 }
-emit({ type: "answer", text: outcome.answer });
 
 function emit(record) {
   process.stdout.write(`${JSON.stringify(record)}\n`);
 }
 
-function runQuestion(problem, runMode) {
-  const work = join(here, "deepsearch-work", runMode);
+function runQuestion(problem, runMode, sessionHome) {
+  const work = join(internalDir(ctnRoot(), "work"), runMode);
   mkdirSync(work, { recursive: true });
   const calls = new Map();
   const order = [];
@@ -52,7 +73,7 @@ function runQuestion(problem, runMode) {
 
   return new Promise((resolve) => {
     const child = spawn(process.execPath, [
-      join(here, "run.mjs"),
+      join(here, "node_modules/@deepseek-ai/dsh/lib/bin.js"),
       "--profile", "headless",
       "--json",
       "--permission-mode", "workspace-write",
@@ -61,7 +82,7 @@ function runQuestion(problem, runMode) {
       cwd: work,
       env: {
         ...process.env,
-        DSH_HOME: here,
+        DSH_HOME: sessionHome,
         DSH_TELEMETRY_DISABLED: "1",
       },
       stdio: ["pipe", "pipe", "pipe"],
@@ -157,7 +178,9 @@ function runQuestion(problem, runMode) {
     child.stdin.end();
     child.on("exit", () => {
       lines.close();
-      resolve({ answer, error });
+      const file = sessionId === "" ? null : findSessionFile(sessionId, sessionHome);
+      const events = file === null ? [] : readSessionEvents(file);
+      resolve({ answer, error, log: events.length === 0 ? "" : events.map((event) => JSON.stringify(event)).join("\n") + "\n" });
     });
   });
 }
@@ -175,7 +198,7 @@ function readAssembledPrompt(sessionId) {
   if (sessionId === "") {
     return null;
   }
-  const file = findSessionFile(sessionId);
+  const file = findSessionFile(sessionId, internalDir(ctnRoot(), "home"));
   if (file === null) {
     return null;
   }
@@ -202,8 +225,34 @@ function readAssembledPrompt(sessionId) {
   return { text: combined, toolNames };
 }
 
-function findSessionFile(sessionId) {
-  const root = join(here, "sessions");
+export function readSessionLog(sessionHome) {
+  const file = findAnySession(join(sessionHome, "sessions"));
+  if (file === null) return "";
+  const events = readSessionEvents(file);
+  return events.length === 0 ? "" : events.map((event) => JSON.stringify(event)).join("\n") + "\n";
+}
+
+function findAnySession(dir) {
+  let entries;
+  try {
+    entries = readdirSync(dir, { withFileTypes: true });
+  } catch {
+    return null;
+  }
+  for (const entry of entries) {
+    const path = join(dir, entry.name);
+    if (entry.isDirectory()) {
+      const found = findAnySession(path);
+      if (found !== null) return found;
+    } else if (entry.name.includes("jsonl")) {
+      return path;
+    }
+  }
+  return null;
+}
+
+function findSessionFile(sessionId, sessionHome) {
+  const root = join(sessionHome, "sessions");
   let workspaces;
   try {
     workspaces = readdirSync(root, { withFileTypes: true });

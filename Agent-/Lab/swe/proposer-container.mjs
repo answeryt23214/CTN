@@ -13,6 +13,11 @@ import { spawn, spawnSync } from "node:child_process";
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 
+if (process.env.CTN_NATIVE === "1") {
+  process.stderr.write("逐轮干预由宿主 dsh.mjs / pi.mjs 执行，容器包装不再单独采集。\n");
+  process.exit(0);
+}
+
 const container = process.env.SWE_CONTAINER;
 const harness = process.env.SWE_HARNESS;
 const repoDir = process.env.SWE_REPO_DIR;

@@ -9,6 +9,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { gradeOfficial } from "./container.mjs";
+import { selfcheckDir } from "../../CTN/file_system/location.ts";
 
 const here = dirname(fileURLToPath(import.meta.url));
 const officialRoot = process.env.SWE_OFFICIAL_ROOT ?? join(here, "..", "..", "..", "..", "SWE-bench_Pro-os");
@@ -27,7 +28,7 @@ if (!existsSync(taskDir)) {
 }
 const image = `ghcr.io/scaleapi/swe-bench_pro-v2:${instanceId}`;
 const patchFile = mode === "gold" ? join(taskDir, "solution", "gold_patch.diff") : null;
-const outDir = join(here, "selfcheck", `${instanceId.slice(0, 40)}-${mode}`);
+const outDir = selfcheckDir(instanceId, mode);
 const result = gradeOfficial({ image, taskDir, patchFile, outDir, name: `ctn-selfcheck-${mode}` });
 process.stdout.write(`${JSON.stringify({ mode, ya: result.ya, reason: result.reason, seconds: result.seconds }, null, 2)}\n`);
 const expected = mode === "gold" ? 1 : 0;

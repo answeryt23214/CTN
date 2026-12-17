@@ -6,13 +6,18 @@ import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, rmSync, statSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { resolveSweRun } from "../../CTN/file_system/location.ts";
 
 export const sweRoot = dirname(fileURLToPath(import.meta.url));
 export const labRoot = join(sweRoot, "..");
 export const agentRoot = join(sweRoot, "..", "..");
 export const cacheRoot = join(sweRoot, "cache");
 export const workRoot = join(sweRoot, "work");
-export const runsRoot = join(sweRoot, "runs");
+
+export function runDirectory(id, agents = []) {
+  if (typeof id !== "string" || !/^[A-Za-z0-9][A-Za-z0-9._-]*$/.test(id) || id.includes("..")) throw new Error("运行编号格式无效");
+  return resolveSweRun(id, agents);
+}
 
 let datasetRows = null;
 

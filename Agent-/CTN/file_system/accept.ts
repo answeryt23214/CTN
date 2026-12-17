@@ -7,6 +7,7 @@ import { storeDir } from "../file_system/location.ts";
 
 export type AcceptInput = {
   task?: string | null;
+  message?: string;
 };
 
 export class NothingToAccept extends Error {
@@ -49,7 +50,7 @@ export function accept(input: AcceptInput = {}): string {
 
   const task = typeof input.task === "string" ? input.task.replace(/\s+/g, " ").trim() : "";
   const message = task.length === 0 ? "accept" : `accept: ${task.slice(0, 72)}`;
-  const committed = git(["commit", "-m", message]);
+  const committed = git(["commit", "-m", input.message ?? message]);
   if (committed.status !== 0) {
     throw new Error(committed.stderr || "git commit 失败");
   }

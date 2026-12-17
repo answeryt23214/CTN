@@ -1,9 +1,11 @@
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { appendFileSync, existsSync, mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { appendFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { dirname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
+import { ctnRoot, questionDir } from "../../CTN/file_system/location.ts";
+import observe from "../intervention/runner/pi.mjs";
 
 const source = fileURLToPath(import.meta.url);
 
@@ -57,6 +59,12 @@ function runQuestion() {
       throw new Error("未采集到 Pi 实际请求里的系统提示和顺序");
     }
     process.stdout.write(records);
+    const question = Number(process.env.CTN_QUESTION);
+    if (process.env.CTN_ROOT && Number.isSafeInteger(question) && question >= 1) {
+      const view = questionDir(ctnRoot(), question);
+      mkdirSync(view, { recursive: true });
+      writeFileSync(join(view, "log.jsonl"), records.endsWith("\n") ? records : records + "\n");
+    }
     console.log(JSON.stringify({ type: "answer", text: answer }));
   } finally {
     if (dirname(scratch) === temporaryRoot) {
@@ -72,6 +80,7 @@ function runQuestion() {
 
 // Pi loads this module as an extension inside the single-question process.
 export default function observePi(pi) {
+  if (globalThis[Symbol.for("ctn.branch")]) return observe(pi);
   const trace = process.env.CTN_PI_TRACE;
   if (!trace) return;
   const reported = new Set();

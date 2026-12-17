@@ -1,6 +1,6 @@
 # SWE 数据产线运行说明（官方 V2 锁定协议）
 
-本产线按 SWE-bench Pro **V2 锁定协议**跑成对数据：每道题纯模型（CTN 内部 acceptor）、dsh、pi 各一遍，
+本产线按 SWE-bench Pro **V2 锁定协议**运行，每道题默认由 dsh 和 pi 各跑一次，
 记录 `Ya`（官方判分 0/1）、`Ytime`（agent 墙钟毫秒）、`Ytok`（输出 token）。agent 在官方镜像容器里跑，
 外网全断、只通模型端点、联网工具关闭；判分在全新镜像重放补丁 + 官方 `test.sh`。
 
@@ -46,20 +46,18 @@ cd D:\agent_model_harness\CTN\Agent-\Lab\swe
 1. 拉镜像（本地没有则 pull，需 VPN）。
 2. 起锁网 agent 容器（internal 网络 + `--add-host api.deepseek.com:转发器IP` + 运行时卷）。
 3. **探针**：外网必断、模型端点必达、git 历史无修复提交、remote 为空；不过即停该题。
-4. `ctn pair`：先跑纯模型基线（宿主、无工具），再经 `proposer-container.mjs` 把 dsh/pi 适配器放进容器跑
+4. `ctn record` 通过 `proposer-container.mjs` 把 dsh/pi 适配器放进容器跑
    （容器内 `timeout -k 30 2940` 兜底，预算 3000s）。
 5. 官方方式取补丁（`git add -A; git diff --cached --binary; git reset`），抄回宿主。
 6. **官方判分**：全新容器重放补丁 + 官方 `tests/test.sh` → `reward.txt`。
-7. `ctn judge` 两侧提交；行追加到 `runs/<runId>/runs.jsonl`。
+7. `ctn judge` 为本次 Agent 提交记录分数，结果追加到实验目录的 `results.jsonl`。
 
 ## 产物与归档
 
-- `runs/<runId>/`：`runs.jsonl`、`summary.json`、每题 `qNN-task.txt`、`qNN-<harness>/{agent.patch, events.jsonl,
-  metrics.json, probe.json, row.json, ctn-pair.log, grade/{reward.txt,output.json,test-sh.log,replay.json}}`、
-  `acceptor/{answer.txt, acceptor.patch, row.json}`。
-- **CTN log/store 正式运行全部保留**：`CTN/log/<runId>-<harness>/report.txt`（归一化差异度量）、
-  `CTN/store` 的 `<runId>-<harness>-qNN-{acceptor,proposer}` 分支（两边回答）。这是课题要的 harness 差异数据。
-- 注意：report 里 proposer 耗时不是真实墙钟，`Ytime` 用适配器自记值。
+- `CTN/data/runs/<时间>_swe/`：`results.jsonl`、`config.json`、每题 `qNN/task.txt`、`qNN/<harness>/{agent.patch, events.jsonl, log.jsonl,
+  metrics.json, probe.json, row.json, ctn-record.log, grade/{reward.txt,output.json,test-sh.log,replay.json}}`。
+- 题目下的 `snapshot` 保存 Agent 快照，仓库在 `_internal/store`。历史交付见 `CTN/data/archive/swe/delivery`。
+- `Ytime` 使用适配器记录的墙钟时间。
 
 ## 磁盘
 
@@ -70,5 +68,4 @@ cd D:\agent_model_harness\CTN\Agent-\Lab\swe
 
 - 探针 `externalReachable` 非空 → 网络锁漏了，检查转发器/内部网络；`modelEndpoint=000` → 转发器没起或域名没钉住。
 - 判分 `patch_apply_failed` → 补丁与镜像 base 不符（多为 CRLF 或 base 漂移）。
-- 纯模型 `no_patch_in_answer` → 它输出了工具调用块/没写补丁，是合法基线（无仓库访问），不是 bug。
 - dsh 起不来 → 确认运行时卷里是 Linux 依赖、宿主入口用 `D:\node\node.exe`。
